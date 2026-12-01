@@ -7,7 +7,11 @@
         {
           "year": 2026,
           "month": 11,
-          "monthly": null,
+          "monthly": {
+            "file": "2026-11.md",
+            "hasSlides": true,
+            "hasPdf": false
+          },
           "weekly": [
             {
               "file": "2026-W48.md",
