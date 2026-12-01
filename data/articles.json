@@ -1,5 +1,1037 @@
 [
   {
+    "id": 3055,
+    "source_name": "投影時代",
+    "title_zh": "愛普生推出清亮全彩親子護眼系列投影機，強調高色彩亮度與護眼功能",
+    "summary_zh": "愛普生針對居家網課與親子學習場景，推出清亮全彩親子護眼系列投影機。該系列搭載自研3LCD即時合光技術與LumiPure煦彩光源，白色亮度與色彩亮度均達2700至2800流明，能避免單片DLP設備的彩虹效應與頻閃。同時支援「愛普生家用投影小助手」小程序，內置多款優質親子教育APP，兼顧硬體護眼與豐富學習資源，滿足幼小銜接及小學階段的居家教育需求。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/112756384526.shtml",
+    "publish_date": "2026-12-02",
+    "keywords": [
+      "愛普生",
+      "3LCD",
+      "色彩亮度",
+      "護眼投影",
+      "親子教育",
+      "LumiPure煦彩光源"
+    ],
+    "mentioned_brands": [
+      "愛普生",
+      "貝瓦兒歌",
+      "騰訊視頻"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3099,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-BHZ511C雷射投影機中關村在線特價促銷43260元",
+    "summary_zh": "松下PT-BHZ511C雷射投影機近日於中關村在線經銷商「格林德益」進行特價促銷，優惠價格為新台幣或人民幣43260元。該款投影機主打5200流明高亮度、雷射光源技術，並具備自動調整優化圖像功能，提供有興趣的消費者前往北京實體店面選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788863.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-BHZ511C",
+      "雷射投影機",
+      "高亮度",
+      "促銷"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3098,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-BMZ41C雷射商務投影機中關村特價促銷39060元",
+    "summary_zh": "松下PT-BMZ41C雷射商務投影機近日於北京中關村商家「格林德益」進行特價促銷活動，優惠價格為人民幣39060元。該款投影機主打高亮度與雷射光源技術，鎖定商務應用市場，提供有採購需求的消費者參考選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788862.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-BMZ41C",
+      "雷射投影機",
+      "商務投影機",
+      "促銷價格"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3097,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-BMZ51C商務雷射投影機中關村特價促銷41160元",
+    "summary_zh": "松下PT-BMZ51C商務雷射投影機近日於北京中關村商家「格林德益」進行特價促銷活動，優惠售價為新台幣或人民幣41160元。該款投影機具備5200流明的高亮度、高清畫質以及雷射光源技術，定位於商務投影市場，提供有採購需求的消費者參考。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788861.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-BMZ51C",
+      "商務投影機",
+      "雷射投影",
+      "高亮投影",
+      "中關村"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3096,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-BMZ51SC投影機促銷優惠39,760元",
+    "summary_zh": "松下PT-BMZ51SC商用激光投影機近日於北京中關村商家「格林德益」進行特價促銷，優惠售價為39760元人民幣。該機型具備5200流明高亮度與雙HDMI接口配置，主打商務應用市場，提供有採購需求的消費者參考。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788860.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-BMZ51SC",
+      "激光投影機",
+      "商用投影機",
+      "促銷價格"
+    ],
+    "mentioned_brands": [
+      "松下"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3095,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-BMZ62C投影機6500流明高清促銷中",
+    "summary_zh": "松下PT-BMZ62C投影機近日於北京中關村商家「格林德益」進行特價促銷活動，價格採面議方式。該產品主打6500流明高清畫質、安裝輕鬆、靈活適配以及節能環保等特色亮點。有興趣的消費者可直接前往北京市海淀區中關村東路66號洽詢選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788859.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-BMZ62C",
+      "投影機",
+      "促銷",
+      "6500流明"
+    ],
+    "mentioned_brands": [
+      "松下"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3094,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-GMZ501C 雷射商用超短焦投影機特價促銷",
+    "summary_zh": "松下PT-GMZ501C商用雷射短焦投影機近日在北京商家格林德益進行特價促銷，優惠價格為人民幣55800元。該機型具備5000流明亮度，主打雷射光源與短焦投影功能，適合商務應用場景，商家地址位於北京市海淀區中關村。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788858.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "松下",
+      "PT-GMZ501C",
+      "雷射投影機",
+      "短焦投影機",
+      "商用投影機"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic",
+      "格林德益"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3093,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "索尼 VPL-EX575 投影機特價促銷 6899 元",
+    "summary_zh": "索尼 VPL-EX575 投影機近日在商家「格林德益」進行特價促銷，優惠價為人民幣 6899 元。該款投影機主打教學與辦公應用，產品規格亮點包含採用 3LCD 投影技術、超高壓汞燈光源以及支援手動變焦功能。有興趣的消費者可直接前往北京市海淀區中關村東的實體店鋪進行選購。",
+    "category": "新品發布",
+    "importance": 1,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788857.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "索尼",
+      "VPL-EX575",
+      "3LCD",
+      "投影機",
+      "特價促銷"
+    ],
+    "mentioned_brands": [
+      "索尼"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3092,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "索尼VPL-EW575商教投影機促銷價6899元",
+    "summary_zh": "索尼VPL-EW575投影機於中關村線上展開特價促銷，優惠價格為6899元人民幣。該款投影機具備4200流明亮度，主打辦公與教育市場。販售商家為格林德益，實體店面位於北京市海淀區中關村東路66號世紀科貿大廈。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788856.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "索尼",
+      "VPL-EW575",
+      "投影機",
+      "促銷",
+      "4200流明"
+    ],
+    "mentioned_brands": [
+      "索尼",
+      "格林德益"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3091,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "索尼VPL-P501XZ雷射投影機中關村特價促銷10999元",
+    "summary_zh": "索尼VPL-P501XZ 5000流明雷射投影機近日於中關村在線商家「格林德益」進行特價促銷，優惠價為人民幣10999元。促銷商家地址位於北京市海淀區中關村東路66號世紀科貿大廈C2301，提供有興趣的消費者前往現場詳詢與採購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788855.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "索尼",
+      "VPL-P501XZ",
+      "雷射投影機",
+      "特價促銷",
+      "中關村"
+    ],
+    "mentioned_brands": [
+      "索尼"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3090,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "光峰 AL-MK625 4K雷射投影機中關村促銷價 41999 元",
+    "summary_zh": "光峰科技旗下 AL-MK625 雷射投影機近日於北京中關村商家「格林德益」進行特價促銷，優惠售價為 41999 人民幣。該款投影機具備超高清 4K 解析度、內建安卓系統、支援 3D 功能以及八點矯正等核心亮點，提供有採購需求的消費者參考選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788853.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "光峰",
+      "AL-MK625",
+      "4K投影機",
+      "雷射投影",
+      "促銷價"
+    ],
+    "mentioned_brands": [
+      "光峰",
+      "格林德益"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3089,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "光峰AL-MK530P雷射投影機促銷優惠價19999元",
+    "summary_zh": "光峰推出AL-MK530P 4K雷射投影機，目前於北京商家「格林德益」進行特價促銷，優惠價格為19999元人民幣。該款投影機主打激光光源、4K超清解析度以及九點矯正功能，吸引有需求的消費者前往北京市海淀區中關村東實體店面洽詢選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788851.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "光峰",
+      "AL-MK530P",
+      "雷射投影機",
+      "4K投影機",
+      "特價促銷"
+    ],
+    "mentioned_brands": [
+      "光峰"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3088,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "光峰 AL-MU630 激光投影機特價促銷，具備6200流明與4K畫質",
+    "summary_zh": "光峰科技旗下AL-MU630激光投影機近日於經銷商處展開特價促銷，價格採面議形式。該機型主打6200流明高亮度、4K超高清解析度以及雷射光源技術，強調色彩表現豐富。針對商用或高階顯示需求的買家，可直接前往北京市海淀區中关村實體店鋪洽詢選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788849.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "光峰",
+      "AL-MU630",
+      "激光投影機",
+      "4K超清",
+      "6200流明"
+    ],
+    "mentioned_brands": [
+      "光峰"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3087,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "光峰AL-W320雷射投影機北京促銷優惠價4521元",
+    "summary_zh": "光峰科技旗下的AL-W320雷射投影機目前於北京經銷商「格林德益」展開特價促銷活動，優惠售價為新台幣換算約4521元人民幣。該款投影機具備3800流明亮度與寬屏規格，主打無線同屏、輕薄便携以及超長光源壽命等產品亮點，提供有需求的消費者前往北京市海淀區中關村東路實體店面選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788846.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "光峰",
+      "AL-W320",
+      "雷射投影機",
+      "促銷",
+      "3800流明"
+    ],
+    "mentioned_brands": [
+      "光峰",
+      "格林德益"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3086,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "光峰 AL-W360 鐳射投影機北京促銷優惠價 6999 元",
+    "summary_zh": "光峰科技旗下 AL-W360 鐳射投影機近日於北京經銷商「格林德益」展開特價促銷，優惠售價為 6,999 元人民幣。該款投影機主打輕薄便携、鐳射光源與高亮度投影等特色規格，吸引有採購需求的消費者前往北京市海淀區中關村東路實體店面洽詢選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788843.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "光峰",
+      "AL-W360",
+      "鐳射投影機",
+      "促銷",
+      "價格"
+    ],
+    "mentioned_brands": [
+      "光峰",
+      "格林德益"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3085,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 H1 小黃人便攜高清投影機促銷優惠2699元",
+    "summary_zh": "投影機品牌大眼橙針對旗下H1型號推出促銷活動，目前於核心合作夥伴「易仁科技」進行特價販售，優惠價格為人民幣2699元。該機型以萌趣便攜與高清投影為訴求，販售地點位於北京市海淀區知春路理想大廈。此波行情提供有興趣的消費者直接前往門市參觀選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788581.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙H1",
+      "投影機行情",
+      "便攜投影",
+      "促銷優惠"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3084,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙C3 Air投影機促銷價829元，主打臥室精靈與夜燈雲台",
+    "summary_zh": "大眼橙品牌推出C3 Air投影機，目前於北京商家「易仁科技」進行特價促銷活動，優惠價格為人民幣829元。該款產品主打「臥室精靈」與「夜燈雲台」設計，主打極速穩定性能，適合放置於臥室等場景使用，吸引有預算考量的消費者關注。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788579.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙",
+      "C3 Air",
+      "投影機",
+      "促銷價",
+      "夜燈雲台"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3083,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙C3 Max投影機臥室巨幕觀影神器特價促銷",
+    "summary_zh": "大眼橙C3 Max智慧投影機近日在通路商易仁科技展開特價促銷，優惠售價為新台幣對應的1527元人民幣。該款產品主打高清畫質、無感對焦以及低噪輕音等核心特色，提供消費者在臥室等場景進行巨幕觀影的具體選擇，目前在北京地區有現貨供應並進行優惠推廣。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788578.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙C3 Max",
+      "投影機",
+      "促銷",
+      "無感對焦",
+      "臥室投影"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3082,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙C5 Pro投影機特價促銷1099元",
+    "summary_zh": "大眼橙C5 Pro投影機近日在通路商易仁科技展開特價促銷活動，優惠售價為1099元人民幣。該款產品主打清晰畫質、智慧畫面矯正以及專業護眼功能，定位為適合臥室使用的百吋智慧影院設備，提供消費者高性價比的選購選擇。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788576.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙",
+      "C5 Pro",
+      "投影機",
+      "促銷",
+      "1099元"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3081,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C5 Ultra 高亮版投影機特價促銷 1799 元",
+    "summary_zh": "大眼橙推出 C5 Ultra 高亮版投影機，近日於經銷商「易仁科技」展開特價促銷活動，優惠價為人民幣 1799 元。該款新品主打輕奢外觀設計，具備精準入幕以及方正清晰的投屏表現，提供全天候的觀影體驗，吸引消費者關注。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788564.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙",
+      "C5 Ultra 高亮版",
+      "投影機",
+      "促銷價格",
+      "新品上市"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3080,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C3 Ultra 投影機特價促銷 2199 元",
+    "summary_zh": "知名投影機品牌大眼橙旗下的 C3 Ultra 機型近日在北京通路商家「易仁科技」展開特價促銷活動，優惠售價為 2199 元人民幣。該款投影機主打觀影娛樂功能，具備高效散熱以及運行安靜等產品特色，吸引有意購入家用娛樂投影設備的消費者關注。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788335.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙",
+      "C3 Ultra",
+      "投影機",
+      "促銷",
+      "價格"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3079,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C5 Ultra 旗艦投影機促銷特惠 2000 元",
+    "summary_zh": "大眼橙 C5 Ultra 旗艦版投影機近日在通路商「易仁科技」展開特價促銷活動，優惠售價為新台幣 2000 元。該款產品主打輕奢外觀設計，並具備精準入幕以及畫面方正清晰等亮點功能，提供消費者具性價比的選購選擇。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1278/12788326.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "大眼橙",
+      "C5 Ultra",
+      "旗艦投影機",
+      "促銷行情"
+    ],
+    "mentioned_brands": [
+      "大眼橙"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3066,
+    "source_name": "ProjectorScreen",
+    "title_zh": "ProjectorScreen.com 針對 JVC 投影機推出基礎與進階實驗室校正服務",
+    "summary_zh": "ProjectorScreen.com 的測試實驗室針對購買 JVC 投影機的客戶推出基礎與進階兩種出貨前色彩校正服務。基礎校正價值 350 美元，涵蓋 SDR 與 HDR10 的四種劇院模式，調整白平衡至 D65 並設定 gamma 與光輸出；進階校正價值 500 美元，提供多達八種或更多的圖像設定與個別色彩調整，每增加一個設定收費 100 美元。消費者在收到投影機時即可套用最佳化設定，並附帶詳細校正前後對比報告。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/basic-and-advanced-jvc-projector-lab-calibration",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "JVC",
+      "投影機",
+      "色彩校正",
+      "ProjectorScreen",
+      "SDR",
+      "HDR10"
+    ],
+    "mentioned_brands": [
+      "JVC",
+      "ProjectorScreen.com"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3065,
+    "source_name": "ProjectorScreen",
+    "title_zh": "ProjectorScreen 推出極米 TITAN Noir 與 HORIZON 30 系列實驗室校正服務",
+    "summary_zh": "通路商 ProjectorScreen.com 的 Projector Test Lab 針對極米 XGIMI TITAN Noir Max、TITAN Noir Pro 與 HORIZON 30 Ultra Max 推出出貨前實驗室色彩校正服務。服務分為基礎版（售價 350 美元，提供至多 4 種模式調整）與進階版（售價 500 美元，提供至多 8 種日、夜及電影觀看模式設置），包含白平衡調整至 D65、SDR 伽瑪設定以及 Dolby Vision 畫質調校，旨在為消費者提供更精準的投影畫質。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/xgimi-titan-noir-lab-calibration-service",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "XGIMI",
+      "TITAN Noir Max",
+      "TITAN Noir Pro",
+      "HORIZON 30 Ultra Max",
+      "ProjectorScreen",
+      "色彩校正",
+      "Dolby Vision"
+    ],
+    "mentioned_brands": [
+      "XGIMI",
+      "ProjectorScreen",
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3064,
+    "source_name": "ProjectorScreen",
+    "title_zh": "ProjectorScreen推出Epson多款投影機實驗室色彩校正服務",
+    "summary_zh": "通路商ProjectorScreen.com宣佈針對Epson旗下多款家用與專業投影機，包含LS9000、LS12000、QB1000、QL3000及QL7000，推出出貨前的實驗室色彩校正服務。該服務分為基礎版（350美元）與進階版（500美元），針對SDR與HDR10訊號進行白平衡、黑白階、Gamma及色彩飽和度優化，協助消費者在不同觀影環境下獲得精準的畫質表現。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-pro-cinema-lab-calibration-service",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "Epson",
+      "ProjectorScreen",
+      "色彩校正",
+      "LS12000",
+      "QB1000",
+      "QL3000",
+      "QL7000"
+    ],
+    "mentioned_brands": [
+      "Epson",
+      "ProjectorScreen",
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3063,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Sony 投影機實驗室校色服務",
+    "summary_zh": "ProjectorScreen.com 針對 Sony VPL-XW5000ES 及 BRAVIA Projector 7、8 與 9 型號推出出貨前實驗室校色服務。提供基礎版（售價 350 美元）與進階版（售價 500 美元）兩種方案，調整項目涵蓋白平衡至 D65、雷射輸出、SDR 伽瑪值及 HDR 映射等，並針對特定輸入端子與光源環境優化色彩表現，提升家用劇院的影像畫質。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/sony-projector-lab-calibration-service",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "Sony",
+      "ProjectorScreen",
+      "校色服務",
+      "VPL-XW5000ES",
+      "BRAVIA Projector"
+    ],
+    "mentioned_brands": [
+      "Sony",
+      "ProjectorScreen"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3062,
+    "source_name": "ProjectorScreen",
+    "title_zh": "ProjectorScreen推出針對海信PX4-Pro、L9Q Pro與C3 Ultra Max之實驗室校色服務",
+    "summary_zh": "知名通路ProjectorScreen.com旗下的Projector Test Lab宣布，針對海信（Hisense）三雷射投影機PX4-Pro、L9Q Pro與C3 Ultra Max提供出貨前的專業實驗室校色服務。該服務分為基本版（價值350美元，提供最多四種畫質設定與D65白平衡調整）與進階版（價值500美元，提供最多八種畫質設定與獨立色彩調整），並會提供詳細的校色前後測量報告，協助消費者在不同觀影環境下獲得最佳畫質表現。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-projector-lab-calibration-service",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "實驗室校色",
+      "三雷射投影機",
+      "畫質調校",
+      "PX4-Pro",
+      "L9Q Pro",
+      "C3 Ultra Max"
+    ],
+    "mentioned_brands": [
+      "ProjectorScreen",
+      "Hisense",
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3061,
+    "source_name": "ProjectorScreen",
+    "title_zh": "ProjectorScreen 推出投影機測試實驗室校正服務",
+    "summary_zh": "通路商 ProjectorScreen.com 針對旗下販售的 JVC、Epson、Hisense、Sony 及 XGIMI 等合資格投影機型號，推出全新的 Projector Test Lab™ 專業色彩校正服務。在設備出貨前，技術人員會實際量測消費者購買的單機，並依照其專用投影幕與觀影習慣進行畫質調校與複測，出貨時會一併提供保存的設定檔與調整前後的對照數據報告。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/projector-test-lab-calibration-now-available",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "ProjectorScreen",
+      "色彩校正",
+      "JVC",
+      "Epson",
+      "Hisense",
+      "Sony",
+      "XGIMI"
+    ],
+    "mentioned_brands": [
+      "ProjectorScreen",
+      "JVC",
+      "Epson",
+      "Hisense",
+      "Sony",
+      "XGIMI"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3060,
+    "source_name": "Epson官方",
+    "title_zh": "數位重塑的埃維爾·克尼維爾博物館利用Epson雷射投影系列將傳奇特技活靈活現",
+    "summary_zh": "Epson於2026年12月1日宣布，美國加州洛斯阿拉米托斯的埃維爾·克尼維爾博物館採用了Epson多功能雷射投影機系列，透過沉浸式投影技術重現1960與1970年代傳奇特技演員埃維爾·克尼維爾驚險刺激的機車飛車特技，為參觀者帶來耳目一新的數位化博物館互動與視覺體驗。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://news.epson.com/news/evel-knievel-immersive-projection",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "Epson",
+      "雷射投影機",
+      "沉浸式投影",
+      "博物館應用"
+    ],
+    "mentioned_brands": [
+      "Epson",
+      "Evel Knievel"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3058,
+    "source_name": "DigiTimes",
+    "title_zh": "DIGITIMES論壇指出：電力而非晶片將成為2027年AI發展瓶頸",
+    "summary_zh": "DIGITIMES論壇討論指出，隨著人工智慧產業快速發展，電力供應將在2027年取代晶片短缺，成為AI發展的主要瓶頸。這項議題凸顯了未來基礎設施與能源供應對科技產業擴張的關鍵影響。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261201VL215/2027-digitimes-chips-nvidia-taiwan.html",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "AI",
+      "電力瓶頸",
+      "DIGITIMES論壇",
+      "基礎設施"
+    ],
+    "mentioned_brands": [
+      "DIGITIMES"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3057,
+    "source_name": "投影時代",
+    "title_zh": "索诺克激光工程投影机赋能岳阳博物馆展陈焕新",
+    "summary_zh": "索诺克（Sonnoc）领航系列激光工程投影机近日成功应用于岳阳博物馆展陈焕新项目。该项目运用索诺克投影机的高亮度、高色彩表现、720度自由旋转安装及高稳定性的激光光源，将临湘长源遗址图景、新石器时代遗存、文物数字化光影展区及唐宋诗词意境等历史文化内容生动呈現，构建了沉浸式历史叙事空间，完美打破了传统静态展陈的局限，让岳阳万年文明记忆通过数字光影焕发新生。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/111965648744.shtml",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "索诺克",
+      "Sonnoc",
+      "激光工程投影机",
+      "岳阳博物馆",
+      "文博展陈",
+      "沉浸式投影"
+    ],
+    "mentioned_brands": [
+      "索诺克",
+      "Sonnoc"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3056,
+    "source_name": "投影時代",
+    "title_zh": "索諾克Sonnoc發布市場銷售渠道特別聲明",
+    "summary_zh": "索諾克（北京）科技有限公司針對中國大陸市場發布銷售渠道特別聲明。官方指出，消費者應透過其京東線上官方自營旗艦店或官方授權商家購買投影機產品，以保障正品權益與售後服務。非官方授權渠道購買之產品將無法享有原廠服務，且可能面臨假冒偽劣或二手翻新風險。官方強調將對未授權之違法銷售行為追究法律責任，維護市場秩序。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/112056405964.shtml",
+    "publish_date": "2026-12-01",
+    "keywords": [
+      "索諾克",
+      "Sonnoc",
+      "銷售渠道",
+      "官方授權",
+      "投影機",
+      "打假"
+    ],
+    "mentioned_brands": [
+      "索諾克",
+      "Sonnoc"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3078,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Sony VPL-XW5000ES 對決 XW5100ES：原生 4K 電影與遊戲投影機規格比較",
+    "summary_zh": "本文詳細比較 Sony 兩款家用劇院投影機 VPL-XW5000ES 與 XW5100ES 的規格差異。兩者皆採用三片原生 4K SXRD 面板與雷射光源。XW5000ES 具備 2,000 流明亮度、X1 Ultimate 晶片及 4K60 遊戲支援；而新型號 5100ES 則提升至 2,200 流明，新增 XR 動態色調對應、4K120 更新率與 ALLM 低延遲模式，兩者皆配置 1.6 倍手動鏡頭與相同的投射比。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/sony-vpl-xw5000es-vs-5100es-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Sony",
+      "XW5000ES",
+      "5100ES",
+      "SXRD",
+      "4K投影機",
+      "雷射投影機"
+    ],
+    "mentioned_brands": [
+      "Sony"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3077,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson LS12000 對決 QB1000：動態色調對應帶來了什麼改變？",
+    "summary_zh": "本文深入比較了Epson兩款家用雷射投影機LS12000與QB1000的規格差異。兩者皆採用3片式3LCD面板、支援4K像素位移與4K/120Hz更新率、2.1倍電動變焦及相同鏡頭位移規格。主要的升級在於QB1000提供較高的3,300流明亮度（LS12000為2,700流明），並搭載QZX處理器與動態色調對應（Dynamic Tone Mapping）功能，減少手動調整HDR的需求，更適合大型螢幕與高亮度環境。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-ls12000-vs-epson-qb1000-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Epson",
+      "LS12000",
+      "QB1000",
+      "3LCD",
+      "動態色調對應",
+      "4K投影機"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3076,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson LS9000 與 LS11000 家用投影機規格比較",
+    "summary_zh": "本文詳細比較了 Epson LS9000 與 LS11000 兩款三晶片 3LCD 雷射 4K 像素偏移家用投影機。兩者均支援 4K/120Hz、2.1 倍電動變焦及 HDR10+。主要差異在於：LS11000 提供較高的 2,500 流明亮度、更廣的水平鏡頭位移（±47.1%）以及白色機身；而 LS9000 亮度為 2,200 流明，採用黑色機身，具備較高的動態對比聲明，但原生對比度無明顯優勢。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-ls9000-vs-epson-ls11000-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Epson",
+      "LS9000",
+      "LS11000",
+      "3LCD",
+      "雷射投影機",
+      "規格比較"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3075,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson LS9000 對決 LS12000：亮度、對比與鏡頭位移規格比較",
+    "summary_zh": "本文詳細比較了 Epson 兩款家庭劇院投影機 LS9000 與 LS12000 的規格差異。兩者皆採用三片 1920x1080 3LCD 面板並透過像素位移實現 4K 解析度，支援 4K/120Hz 高更新率、電動 2.1 倍變焦、±96.3% 垂直鏡頭位移及 10 組鏡頭記憶。主要差異在於 LS12000 的製造商亮度評級提升至 2,700 流明（LS9000 為 2,200 流明），且具備更寬的水平鏡頭位移（±47.1% 對比 LS9000 的 ±24%），兩者皆支援 HDR10+ 與 HLG，提供玩家高品質的安裝與遊戲體驗。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-ls9000-vs-epson-ls12000-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Epson",
+      "LS9000",
+      "LS12000",
+      "3LCD",
+      "4K 120Hz",
+      "規格比較"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3074,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 PT1 對決 PX3-PRO：超短焦抗光幕上的亮度表現與規格比較",
+    "summary_zh": "本文詳細比較了海信兩款旗艦超短焦投影機 PT1 與 PX3-PRO 的規格差異。兩者皆採用單晶片 DLP、像素位移 4K 解析度與 RGB 三色雷射光源，支援 Dolby Vision 及 Google TV 系統。在規格上，PT1 的額定亮度為 2,500 ANSI 流明，投射比 0.20:1；而 PX3-PRO 的亮度則提升至 3,000 ANSI 流明，投射比 0.22:1。評測重點在於協助消費者根據實際使用的抗光幕與安裝空間，挑選出最合適的光輸出亮度與機身幾何配置。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-pt1-vs-hisense-px3-pro-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Hisense PT1",
+      "Hisense PX3-PRO",
+      "UST projector",
+      "triple laser",
+      "4K projector",
+      "Dolby Vision"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "ProjectorScreen",
+      "ProjectorReviews"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3073,
+    "source_name": "ProjectorScreen",
+    "title_zh": "JVC NZ500 對決 Sony XW5000ES：兩款原生 4K 家庭劇院投影機規格深度比較",
+    "summary_zh": "本文深入比較 JVC NZ500 與 Sony VPL-XW5000ES 兩款原生 4K 家庭劇院投影機。兩者皆採用藍雷射螢光體光源，額定亮度達 2,000 流明，且不內建喇叭與串流系統。規格差異方面，JVC NZ500 搭載三片 4096×2160 D-ILA 面板、支援 HDR10+ 與 Frame Adapt HDR 動態色調對應，並配備 1.6 倍電動鏡頭記憶功能；Sony VPL-XW5000ES 則採用三片 3840×2160 SXRD 面板、X1 Ultimate 影像處理晶片，並使用 1.6 倍手動鏡頭調整。兩款機種皆鎖定獨立視聽室的固定螢幕系統，提供高水準的影像表現。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/jvc-nz500-vs-sony-vpl-xw5000es-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "JVC NZ500",
+      "Sony XW5000ES",
+      "4K投影機",
+      "D-ILA",
+      "SXRD",
+      "雷射投影機",
+      "規格比較"
+    ],
+    "mentioned_brands": [
+      "JVC",
+      "Sony"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3072,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson QB1000 對決 JVC NZ700：HDR、4K120 與視聽室配置評比",
+    "summary_zh": "本文針對 Epson QB1000 與 JVC NZ700 兩款高階家用劇院投影機進行深度規格對比。Epson QB1000 採用三片 3LCD 面板與雙軸像素位移，具備 3,300 流明亮度、4K120 高更新率支援及 2.1 倍電動鏡頭；JVC NZ700 則搭載原生 4K D-ILA 面板，提供 2,300 流明、優異的暗場對比與劇院色彩濾鏡。兩者皆支援 HDR10+ 與動態色調對映，且無內建揚聲器或智慧系統。消費者可依據亮度需求、遊戲更新率偏好及房間遮光條件來選擇最適合的機型。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-qb1000-vs-jvc-nz700-review-based-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Epson QB1000",
+      "JVC NZ700",
+      "4K120",
+      "HDR10+",
+      "3LCD",
+      "D-ILA",
+      "雷射投影機"
+    ],
+    "mentioned_brands": [
+      "Epson",
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3071,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 XR10 與 Soundcore Nebula X1 Pro 投影機規格與定位比較",
+    "summary_zh": "本文針對海信 Hisense XR10 與 Soundcore Nebula X1 Pro 兩款 4K 三色雷射投影機進行詳細規格對比。海信 XR10 定位為固定式安裝投影機，具備 6,000 ANSI 流明、0.47 吋 DLP 晶片、2.38 倍光學變焦、光學鏡頭位移與 31W Devialet 2.1 聲道音響。Soundcore Nebula X1 Pro 則主打可移動式家庭劇院系統，擁有 3,500 ANSI 流明、內建無線環繞喇叭、重低音、麥克風、25 度馬達微型雲台及 Google TV 系統。兩者皆支援 4K HDR 與三色雷射光源，但面向不同的安裝應用情境。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-xr10-vs-soundcore-nebula-x1-pro-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Hisense XR10",
+      "Soundcore Nebula X1 Pro",
+      "三色雷射投影機",
+      "4K投影機",
+      "規格比較"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "Soundcore"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3070,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 PT1 對決峰米 THEATER：現代便利性與經典電影超短焦投影機比較",
+    "summary_zh": "本文針對海信 PT1 與原版峰米 THEATER 兩款 4K 超短焦三雷射投影機進行規格與功能對比。兩者均採用單晶片 DLP、像素位移 4K 與杜比視界，但海信 PT1 提供 2,500 ANSI 流明、0.20:1 投射比、Google TV 系統及主動式 3D 支援；而峰米 THEATER 則搭載 1,800 ISO 流明、ALPD 雷射系統、0.23:1 投射比與 Bowers & Wilkins 音響，並運行 Android TV 11。在智慧平台與便利性上各有優劣。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-pt1-vs-formovie-theater-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Hisense PT1",
+      "Formovie THEATER",
+      "超短焦投影機",
+      "三雷射",
+      "4K投影機"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "Formovie",
+      "Bowers & Wilkins"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3069,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 XR10 與 엡森 LS9000 家用投影機規格比較",
+    "summary_zh": "本文詳細比較海信 XR10 與 Epson LS9000 兩款高階雷射投影機。海信 XR10 採用 0.47 吋 DLP 晶片與 RGB 三色雷射，具備 6,000 ANSI 流明高亮度、智慧串流與 Devialet 2.1 內建音響；而 Epson LS9000 則採三片原生 1080p 液晶面板、藍雷射搭配螢光粉技術，提供 2,200 流明、電動鏡頭控制、十組鏡頭記憶及真 4K/120 顯示能力。兩者定位不同，XR10 適合高亮度智慧整合環境，LS9000 則專為劇院級獨立音源與安裝空間打造。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-xr10-vs-epson-ls9000-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Hisense XR10",
+      "Epson LS9000",
+      "雷射投影機",
+      "4K投影機",
+      "規格比較",
+      "DLP",
+      "3LCD"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "Epson",
+      "Devialet"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3068,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson LS11000 與 LS12000 投影機規格對比：暗室中的黑位表現差距有多大？",
+    "summary_zh": "本文詳細比較了Epson兩款高階家用劇院投影機LS11000與LS12000的規格與實際表現。兩者皆採用3LCD面板、雷射磷光光源，支援4K120Hz輸入、2.1倍電動鏡頭及鏡頭記憶功能。主要差異在於LS12000搭載UltraBlack光學技術，提供較高的2700流明亮度，而LS11000則為2500流明。文章指出，LS12000在暗室或光控良好的環境中能呈現更深沉的黑位與更高亮度，但在客廳等反射光較多的混用空間中，兩者的畫質差距較不易察覺。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-ls11000-vs-epson-ls12000-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "Epson",
+      "LS11000",
+      "LS12000",
+      "3LCD",
+      "4K120",
+      "雷射投影機",
+      "規格對比"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3067,
+    "source_name": "ProjectorScreen",
+    "title_zh": "JVC NZ800 與 NZ900 高階家庭劇院投影機規格效能深度比較",
+    "summary_zh": "本文詳細比較 JVC 兩款高階家庭劇院投影機 NZ800 與 NZ900。兩者皆具備原生 4K D-ILA 面板、第二代 8K/e-shiftX 技術及 4K120 輸入支援。主要差異在於 NZ900 擁有較高的 3,300 流明亮度（NZ800 為 2,700 流明）、150,000:1 原生對比度（NZ800 為 100,000:1），以及升級的 100mm 全玻璃鏡頭與更廣的鏡頭位移範圍（NZ800 為 65mm 鏡頭），適合大型劇院銀幕與嚴苛安裝環境。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/jvc-nz800-vs-jvc-nz900-projector-comparison",
+    "publish_date": "2026-11-30",
+    "keywords": [
+      "JVC",
+      "NZ800",
+      "NZ900",
+      "D-ILA",
+      "4K投影機",
+      "家庭劇院"
+    ],
+    "mentioned_brands": [
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3050,
     "source_name": "當貝Dangbei官方",
     "title_zh": "在家跨年派對指南：結合遊戲與大螢幕投影打造歡樂氛圍",
