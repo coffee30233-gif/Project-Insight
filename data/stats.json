@@ -1,5 +1,5 @@
 {
-  "total_articles": 2143,
+  "total_articles": 2144,
   "total_sources": 35,
   "by_source": {
     "Reddit r/projectors": 920,
@@ -13,7 +13,7 @@
     "XGIMI官方": 33,
     "ZNDS投影頻道": 25,
     "Epson官方": 17,
-    "AV Network": 16,
+    "AV Network": 17,
     "IT之家": 12,
     "知乎": 2,
     "流媒体网": 2,
@@ -40,17 +40,17 @@
   },
   "by_category": {
     "供應鏈": 45,
-    "市場數據": 201,
+    "市場數據": 202,
     "技術動態": 252,
     "新品發布": 1645
   },
-  "latest_publish_date": "2026-12-02",
+  "latest_publish_date": "2026-12-03",
   "link_check": {
     "by_status": {
       "blocked": 651,
       "dead": 6,
       "ok": 972,
-      "unchecked": 1353
+      "unchecked": 1357
     },
     "last_checked_at": "2026-10-01T07:21:50.171791+00:00"
   }

@@ -1,5 +1,27 @@
 [
   {
+    "id": 3102,
+    "source_name": "AV Network",
+    "title_zh": "預算縮減但螢幕更大：Sony的Ventura談商用AV產業現狀",
+    "summary_zh": "AV Technology品牌與內容總監Cindy Davis探討了當前商用AV與IT產業的發展趨勢，指出市場面臨預算縮減但大螢幕需求增加的現象。她在文中分享了對於現代工作場所與高等教育校園體驗精神的觀察，並關注人工智慧（AI）在工作場所中所扮演的角色與影響。",
+    "category": "市場數據",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.avnetwork.com/news/smaller-budgets-bigger-screens-sonys-ventura-on-the-state-of-commercial-av",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "商用AV",
+      "AV Technology",
+      "Cindy Davis",
+      "大螢幕",
+      "AI"
+    ],
+    "mentioned_brands": [
+      "Sony"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3055,
     "source_name": "投影時代",
     "title_zh": "愛普生推出清亮全彩親子護眼系列投影機，強調高色彩亮度與護眼功能",
