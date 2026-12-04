@@ -1,5 +1,271 @@
 [
   {
+    "id": 3106,
+    "source_name": "Epson官方",
+    "title_zh": "Epson 投影機、印表機與掃描器榮獲 2026 年 Good Design 設計獎",
+    "summary_zh": "Epson 於 2026 年 12 月 3 日宣布，其多款產品在素有日本唯一綜合設計獎之稱的 Good Design Awards 中脫穎而出，獲得 2026 年度獎項肯定。此次獲獎產品涵蓋了投影機、印表機以及掃描器等多個產品線，展現了 Epson 在產品外觀設計與提升日常便利性上的持續創新與卓越成就。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://news.epson.com/news/projectors-printers-scanners-good-design-awards-2026",
+    "publish_date": "2026-12-04",
+    "keywords": [
+      "Epson",
+      "Good Design Awards",
+      "投影機",
+      "設計獎"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3117,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "ROLY RL-E6U 北京特價 42000 元",
+    "summary_zh": "ROLY RL-E6U 投影機近日在北京經銷商「偉業投影」進行特價促銷，優惠售價為 42000 元人民幣。該產品主打超高亮度、高效實用與輕巧便攜等亮點，實體店面位於北京市海澱區海澱 19-1 號中成大廈，提供有興趣的消費者直接前往參觀選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793466.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "ROLY RL-E6U",
+      "投影機行情",
+      "特價促銷",
+      "高亮度投影機"
+    ],
+    "mentioned_brands": [
+      "ROLY",
+      "偉業投影"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3116,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "索諾克 SNP-LC46DHW 北京地區促銷價 11550 元",
+    "summary_zh": "根據中關村在線報導，投影機品牌索諾克（SONO）旗下的 SNP-LC46DHW 機型，近期於北京地區的經銷商「偉業投影」展開特價促銷活動。該產品目前的優惠售價為人民幣 11,550 元。有興趣的消費者可前往位於北京市海淀區中成大廈 7 層的實體店面進行諮詢與選購。本次資訊主要針對該特定型號的零售通路價格變動與促銷動態。",
+    "category": "市場數據",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793465.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "索諾克",
+      "SNP-LC46DHW",
+      "投影機",
+      "促銷",
+      "零售價格"
+    ],
+    "mentioned_brands": [
+      "索諾克"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3115,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "索諾克 SNP-AC55LU 北京促銷熱賣",
+    "summary_zh": "索諾克 SNP-AC55LU 投影機近日在北京商家「偉業投影」進行特價促銷，價格採面議方式。該產品主打高亮度、U盤直讀以及無線投屏等功能亮點，店面位於海澱區海澱19-1號中成大，提供有興趣的消費者前往選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793464.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "索諾克",
+      "SNP-AC55LU",
+      "投影機促銷",
+      "無線投屏"
+    ],
+    "mentioned_brands": [
+      "索諾克"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3114,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "明基 EH6834 北京地區特價 6800 元促銷中",
+    "summary_zh": "根據中關村線上報導，明基 (BenQ) EH6834 投影機近日在北京經銷商「偉業投影」展開特價促銷活動，優惠售價為新台幣換算約 6800 元人民幣。該款產品主打豐富色彩、清晰畫面以及智慧省電等特色亮點，實體店家位於北京市海淀區中成大廈，提供有興趣的消費者前往選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793463.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "明基",
+      "EH6834",
+      "投影機",
+      "促銷",
+      "價格"
+    ],
+    "mentioned_brands": [
+      "BenQ",
+      "明基"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3113,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "Acer宏碁 AX620r北京促銷熱賣",
+    "summary_zh": "Acer宏碁 AX620r投影機近日在北京經銷商「偉業投影」展開特價促銷活動，採價格面議方式銷售。該款投影機主打高畫質與高流明度，能提供清晰的投影畫面，實體店面位於海澱區海澱19-1號中成大，提供有採購需求的消費者前往洽詢選購。",
+    "category": "新品發布",
+    "importance": 1,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793462.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "Acer宏碁",
+      "AX620r",
+      "投影機促銷",
+      "高流明",
+      "經銷商"
+    ],
+    "mentioned_brands": [
+      "Acer",
+      "宏碁"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3112,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "愛普生CB-L690U北京促銷價21000元",
+    "summary_zh": "愛普生CB-L690U投影機近日在北京經銷商「偉業投影」進行特價促銷，優惠價格為人民幣21000元。該機型主打恆定輸出、迅速開機及清晰的圖像表現，店家位於海淀區海淀19-1號，提供有興趣的消費者前往選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793461.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "愛普生",
+      "CB-L690U",
+      "投影機",
+      "促銷價",
+      "雷射投影機"
+    ],
+    "mentioned_brands": [
+      "愛普生",
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3111,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "愛普生CB-L530U投影機北京促銷價14000元",
+    "summary_zh": "根據中關村線上報導，愛普生CB-L530U投影機近日在北京經銷商「偉業投影」進行特價促銷，優惠價格為人民幣14000元。店家地址位於海澱區海澱19-1號中成大廈7層，提供給有採購需求的消費者參考諮詢。",
+    "category": "市場數據",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793460.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "愛普生",
+      "CB-L530U",
+      "投影機",
+      "促銷價",
+      "偉業投影"
+    ],
+    "mentioned_brands": [
+      "愛普生",
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3110,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-XZ401C北京促銷價10500元",
+    "summary_zh": "松下PT-XZ401C高亮投影機近日在北京商家「偉業投影」進行特價促銷，優惠價格為人民幣10500元。該商家位於海澱區海澱19-1號中成大廈7層，提供相關產品的實體諮詢服務，適合有採購高亮度投影機需求的消費者前往了解與選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793459.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "松下",
+      "PT-XZ401C",
+      "投影機行情",
+      "促銷價",
+      "偉業投影"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3109,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-BMZ51SC 北京市場特價 39,760 元人民幣",
+    "summary_zh": "松下PT-BMZ51SC商務雷射投影機近日在北京經銷商「偉業投影」展開特價促銷，優惠售價為 39,760 元人民幣。該機型主打商務應用與雷射光源技術，並配備雙HDMI介面，實體店面位於北京市海淀區海淀19-1號，提供有採購需求的消費者參考。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793458.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "松下",
+      "PT-BMZ51SC",
+      "雷射投影機",
+      "商務投影",
+      "投影機行情"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3108,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下PT-X427C投影機北京促銷價6500元",
+    "summary_zh": "松下（Panasonic）PT-X427C投影機近日於北京地區展開特價促銷活動，經銷商「偉業投影」給出的優惠價格為人民幣6500元。有興趣的消費者可前往北京市海淀區中成大厦7層的實體店面洽詢詳細規格與採購資訊。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1279/12793456.html",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "松下",
+      "PT-X427C",
+      "投影機行情",
+      "促銷價"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3107,
+    "source_name": "AV Network",
+    "title_zh": "艾威·克尼維爾重返榮耀：結合 Epson 投影技術",
+    "summary_zh": "本文報導關於傳奇特技人物艾威·克尼維爾的活動中，結合了 Epson 投影機技術的應用實例，展現沉浸式投影在娛樂與特技表演展示領域的整合與視覺效果。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.avnetwork.com/news/evel-knievel-rides-again-with-epson-projection",
+    "publish_date": "2026-12-03",
+    "keywords": [
+      "Epson",
+      "投影技術",
+      "沉浸式投影"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3102,
     "source_name": "AV Network",
     "title_zh": "預算縮減但螢幕更大：Sony的Ventura談商用AV產業現狀",
