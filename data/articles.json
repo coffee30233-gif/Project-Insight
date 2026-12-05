@@ -1,5 +1,29 @@
 [
   {
+    "id": 3121,
+    "source_name": "當貝Dangbei官方",
+    "title_zh": "如何將聲霸或外部喇叭連接至投影機：完整教學與介面指南",
+    "summary_zh": "當貝官方發布指南，探討如何為投影機連接外部聲霸與喇叭以改善音效體驗。文章分析了HDMI eARC/ARC、光纖S/PDIF、3.5mm音源孔及藍牙等各種連接方式的頻寬限制、延遲修正與音量控制特點，並詳細比較HDMI 2.1 eARC（頻寬高達37 Mbps並支援杜比全景聲等無失真格式）與傳統ARC的差異，幫助用戶在客廳劇院搭建時挑選最適合的音訊輸出方案。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://us.dangbei.com/blogs/newsroom/how-to-connect-soundbar-speakers-to-projector",
+    "publish_date": "2026-12-04",
+    "keywords": [
+      "投影機音訊",
+      "聲霸",
+      "HDMI eARC",
+      "HDMI ARC",
+      "藍牙喇叭",
+      "家庭劇院"
+    ],
+    "mentioned_brands": [
+      "當貝",
+      "Dangbei"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3106,
     "source_name": "Epson官方",
     "title_zh": "Epson 投影機、印表機與掃描器榮獲 2026 年 Good Design 設計獎",
