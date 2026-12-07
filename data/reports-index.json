@@ -14,6 +14,11 @@
           },
           "weekly": [
             {
+              "file": "2026-W49.md",
+              "hasSlides": true,
+              "hasPdf": true
+            },
+            {
               "file": "2026-W48.md",
               "hasSlides": true,
               "hasPdf": true
