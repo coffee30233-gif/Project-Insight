@@ -1,5 +1,242 @@
 [
   {
+    "id": 3136,
+    "source_name": "投影時代",
+    "title_zh": "光峰科技獲評「水晶球優秀新質生產力公司」",
+    "summary_zh": "光峰科技近日獲《證券市場週刊》舉辦的2026年「水晶球」評選為「優秀新質生產力公司」。該公司憑藉原創ALPD半導體激光光源技術與全鏈路專利護城河，持續推進影院放映、專業顯示與車載光學等多元賽道落地。其核心技術已實現國內影院放映安裝量逾3萬套，並被飛利浦、愛普生、NEC等國際大廠引證數百次。2024與2025年研發投入均超過2.4億元，截至2026年6月30日全球累計專利申請及授權共3071項，展現技術自主可控與產業升級的標竿示範意義。",
+    "category": "技術動態",
+    "importance": 4,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/182830436617.shtml",
+    "publish_date": "2026-12-09",
+    "keywords": [
+      "光峰科技",
+      "ALPD",
+      "激光光源",
+      "專利布局",
+      "新質生產力",
+      "激光顯示"
+    ],
+    "mentioned_brands": [
+      "光峰科技",
+      "中影光峰",
+      "飛利浦",
+      "歐司朗",
+      "愛普生",
+      "NEC"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3148,
+    "source_name": "ProjectorScreen",
+    "title_zh": "如何運用投影機打造桌上角色扮演遊戲（D&D）的動態戰鬥地圖",
+    "summary_zh": "本文探討如何將投影機應用於桌上角色扮演遊戲（如 D&D），透過將投影機安裝於天花板並向下投射，將餐桌轉變為動態戰鬥地圖。相比於使用電視，投影機具備不佔用桌面空間、無玻璃反光及可靈活調整畫面大小等優勢。選購時需特別注意三項關鍵規格：首先，投影機必須具備「360度投影」認證，以確保垂直向下安裝時不會因散熱問題損壞硬體；其次，需根據安裝高度計算投射比（Throw Ratio），以匹配桌面尺寸；最後，建議選擇具備 1080p 或 4K 解析度、3,000 流明以上亮度的雷射投影機，以確保在室內光線下仍能清晰呈現地圖細節。此外，具備光學變焦、鏡頭位移與梯形校正功能，能進一步提升安裝與畫面調整的便利性。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/dnd-battlemap-projector-refresh-draft",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "投影機",
+      "桌上遊戲",
+      "投射比",
+      "360度投影",
+      "雷射投影機"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
+    "id": 3147,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 Hisense PX3 Pro 與 PX4 Pro 超短焦投影機規格對比分析",
+    "summary_zh": "本文針對海信（Hisense）兩款超短焦（UST）雷射投影機 PX3 Pro 與 PX4 Pro 進行深度對比。PX4 Pro 作為升級版，在規格上有顯著提升，包括亮度從 3,000 ANSI 流明提升至 3,500 ANSI 流明，對比度從 3,000:1 提升至 6,500:1，並新增了具備 7 段手動調節與 2 段預設的光學光圈（Optical Iris）。兩者皆採用 0.47 吋 DLP 晶片與 RGB 三色雷射光源，支援 4K 像素位移與 Dolby Vision 等 HDR 格式。PX4 Pro 的投射比優化至 0.20:1，且支援最大 200 吋投影畫面。雖然 PX4 Pro 在色彩覆蓋率（BT.2020 達 118%）與亮度表現更佳，但 PX3 Pro 仍被視為高性價比的選擇，適合預算有限的消費者。文中強調，PX4 Pro 的光圈設計能有效平衡亮度與黑位表現，是其核心升級亮點。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-px3-pro-vs-px4-pro-ust-projector-comparison-alan-original-draft",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "Hisense",
+      "PX3 Pro",
+      "PX4 Pro",
+      "超短焦投影機",
+      "雷射投影",
+      "DLP"
+    ],
+    "mentioned_brands": [
+      "Hisense"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3146,
+    "source_name": "ProjectorScreen",
+    "title_zh": "超短焦投影機地升抗光幕選購指南：2026年最新款式與規格解析",
+    "summary_zh": "本文介紹專為超短焦（UST）投影機設計的電動地升式抗光幕（Floor-Rising Screen），主打無需鑽孔安裝、開機自動升起、關機隱藏的便利特性。文章評選出2026年多款主流產品，包含提供100至120吋、增益0.7、視角160度的Spectra Phoenix，以及支援至150吋大畫面與USB觸發的Spectra Equinox。這些地升幕常與Hisense L9Q Pro及PX4 Pro等雷射電視機型進行搭售，提供客廳劇院更彈性的視聽解決方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/floor-rising-projector-screen-guide",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "地升幕",
+      "超短焦投影機",
+      "抗光幕",
+      "ALR",
+      "Spectra Phoenix",
+      "Spectra Equinox"
+    ],
+    "mentioned_brands": [
+      "Spectra",
+      "Hisense",
+      "Screen Innovations"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3145,
+    "source_name": "ProjectorScreen",
+    "title_zh": "終極投影機選購指南：技術解析與市場趨勢",
+    "summary_zh": "本文為 ProjectorScreen 發布的綜合選購指南，旨在協助消費者釐清投影機規格與應用場景。文中強調現代投影機已整合三色雷射、HDR 處理及高刷新率遊戲功能。特別提到 DLP 投影機中「可調式光圈（Adjustable Irises）」技術的普及，透過機械式光控平衡亮度與黑位表現，並點名 Hisense PX4-Pro、XR10 及 XGIMI TITAN Noir Max 等具備此功能的代表性機種。指南同時解釋了光源（雷射、LED、燈泡）與成像技術（DLP、LCD、LCoS）的差異，並提醒消費者在選購時應考量安裝環境與用途，以區分家庭劇院與商務簡報機型的需求差異。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/the-ultimate-projector-buyers-guide",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "投影機選購",
+      "三色雷射",
+      "DLP",
+      "可調式光圈",
+      "Hisense",
+      "XGIMI"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "XGIMI"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3144,
+    "source_name": "ProjectorScreen",
+    "title_zh": "超短焦（UST）投影機終極選購指南",
+    "summary_zh": "ProjectorScreen網站發布了2026年最新超短焦（UST）投影機選購指南，協助消費者在客廳打造100至150吋的大銀幕劇院體驗。指南歸納出五大選購關鍵步驟：根據觀影距離挑選銀幕尺寸（建議100吋對應10英尺距離）、評估環境光源以決定是否搭配UST抗光幕（ALR）、統一亮度測量標準（如ANSI或ISO流明對比）、重視原生對比與HDR及遊戲低延遲等核心功能，最後則強調購買前必須確認擺放家具與投射距離的適配性。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/ust-projector-buying-guide",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "超短焦投影機",
+      "UST",
+      "選購指南",
+      "抗光幕",
+      "ALR",
+      "ANSI流明"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
+    "id": 3141,
+    "source_name": "DigiTimes",
+    "title_zh": "台灣光聖科技準備量產 100mW-200mW 連續波雷射，瞄準 AI 光互連市場",
+    "summary_zh": "台灣光通訊元件廠商光聖科技（WaveSplitter）近期宣布，其開發的 100mW 至 200mW 連續波（CW）雷射產品已進入量產準備階段。該技術主要針對 AI 資料中心內部的光互連需求進行優化，旨在提升高速數據傳輸效率。儘管該產品目前主要應用於 AI 運算架構中的光通訊模組，但隨著雷射光源技術在投影顯示領域的應用日益廣泛，此類高功率雷射技術的量產進展，對於未來投影機光源模組的成本結構與技術演進具有潛在的參考價值。",
+    "category": "供應鏈",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261208PD216/production-laser-taiwan-communications-chips.html",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "光聖科技",
+      "CW雷射",
+      "光互連",
+      "AI",
+      "雷射光源"
+    ],
+    "mentioned_brands": [
+      "WaveSplitter"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3139,
+    "source_name": "投影時代",
+    "title_zh": "光峰科技核心技術人員大換新：新增三人、兩人辭任，五人團隊四張新面孔",
+    "summary_zh": "深圳光峰科技於2026年12月5日發布公告，新增認定張宣布、侯海雄、唐云飛三人為公司核心技術人員，原核心技術人員余新、郭祖強則因個人及家庭原因辭職。這是光峰科技繼8月後年內第二次調整核心技術人員名單，調整後團隊由五人組成，其中四人為年內新認 定。三名新成員分別具備15至22年研發經驗，專精於系統架構、半導體激光光源及光机整机硬件，契合公司近年由整機向核心器件延伸的戰略方向。光峰科技表示公司研發體系完善，不對單一核心技術人員產生重大依賴。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/172825666864.shtml",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "光峰科技",
+      "核心技術人員",
+      "ALPD",
+      "激光光源",
+      "人事變動"
+    ],
+    "mentioned_brands": [
+      "光峰科技",
+      "創維",
+      "威創視訊",
+      "步步高"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3138,
+    "source_name": "投影時代",
+    "title_zh": "高校顯示設備選型難？記住愛普生「468」和「345」兩大原則！",
+    "summary_zh": "針對高校智慧教室投影機選型難題，愛普生推出「4/6/8原則」與「3/4/5亮度原則」兩大科學選型指南。尺寸選型依據教室縱向進深與觀看距離，透過系數4、6、8反推最適螢幕高度；亮度選型則結合屏前環境光照度實測，以3至5倍的經驗閾值正向計算所需流明數，並搭配分區布光方案，協助學校採購人員精準匹配顯示設備，避免資源浪費並確保最佳教學視野。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/172840628964.shtml",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "愛普生",
+      "教育投影機",
+      "選型原則",
+      "智慧教室",
+      "亮度計算"
+    ],
+    "mentioned_brands": [
+      "愛普生"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3137,
+    "source_name": "投影時代",
+    "title_zh": "贏康科技與Alterface簽署戰略合作協議",
+    "summary_zh": "北京贏康科技股份有限公司於11月17日在美國IAAPA展會現場，與比利時互動游樂技術企業Alterface正式簽署戰略合作協議。雙方將結合各自優勢，為中國市場的主題公園、文化場館及旅遊目的地開發與提供沉浸式游樂解決方案。贏康科技將擔任中國市場合作夥伴，推動互動技術系統在地項目的集成應用；Alterface則提供其專有的空間定位、瞄准技術及互動技術體系，全面支撐沉浸式項目的創意設計與交付，深化雙方在文旅視聽領域的合作。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/181947566925.shtml",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "贏康科技",
+      "Alterface",
+      "戰略合作",
+      "沈浸式游樂",
+      "視聽系統",
+      "主題公園"
+    ],
+    "mentioned_brands": [
+      "贏康科技",
+      "Alterface",
+      "華納兄弟",
+      "六旗樂園",
+      "樂高"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3135,
     "source_name": "ZOL投影機頻道",
     "title_zh": "易仁科技 YR-CL7816工程激光投影機專業大屏優選限時活動價",
