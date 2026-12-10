@@ -1,5 +1,79 @@
 [
   {
+    "id": 3154,
+    "source_name": "DigiTimes",
+    "title_zh": "中國AI PCB熱潮面臨至2028年的設備工具瓶頸",
+    "summary_zh": "DIGITIMES報導指出，隨著中國AI PCB（印刷電路板）需求持續增長，預計在2028年前將面臨嚴重的工具與設備產能瓶頸，這可能影響相關電子零組件的供應鏈與生產進度。",
+    "category": "供應鏈",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261210PD210/pcb-2028-equipment-capacity-laser.html",
+    "publish_date": "2026-12-10",
+    "keywords": [
+      "AI PCB",
+      "供應鏈",
+      "設備瓶頸",
+      "產能"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
+    "id": 3152,
+    "source_name": "投影時代",
+    "title_zh": "從燭光到雷射：投影機四百年演進史與下一個十年的空間想像",
+    "summary_zh": "本文回顧投影機長達四百年的演進史，從17世紀的魔法灯、CRT三枪投影機，發展到現代的LCD與DLP雙雄，並探討教育、商用及家用市場的普及。根據洛圖科技（RUNTO）數據，2025年全球投影機市場出貨量約1920.6萬台，銷售額達84.4億美元；其中雷射投影出貨量達237.9萬台，2020至2025年間複合成長率高達23.4%，中國品牌更佔據全球近半壁江山，展現投影技術從早期奢侈品轉為空間運算與大屏入口的發展軌跡。",
+    "category": "市場數據",
+    "importance": 4,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/11/192045649766.shtml",
+    "publish_date": "2026-12-10",
+    "keywords": [
+      "洛圖科技",
+      "雷射投影",
+      "出貨量",
+      "3LCD",
+      "DLP",
+      "投影機歷史"
+    ],
+    "mentioned_brands": [
+      "洛圖科技",
+      "愛普生",
+      "索尼",
+      "富可视",
+      "德州仪器",
+      "NEC",
+      "科视",
+      "东芝",
+      "松下",
+      "日立",
+      "三洋"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3157,
+    "source_name": "AV Network",
+    "title_zh": "ViewSonic 發布 WPD-900 無線螢幕投屏套件",
+    "summary_zh": "本篇報導介紹優派（ViewSonic）推出的 WPD-900 無線螢幕投屏套件（Wireless Screen Casting Kit）。該產品主要針對商用與教育簡報需求，提供即插即用的無線影像傳輸方案，可方便連接投影機與各式顯示器，簡化會議與教學環境中的設備傳輸流程。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Indirect",
+    "url": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-viewsonic-wpd-900-wireless-screen-casting-kit",
+    "publish_date": "2026-12-09",
+    "keywords": [
+      "ViewSonic",
+      "WPD-900",
+      "無線投屏",
+      "Screen Casting",
+      "無線簡報套件"
+    ],
+    "mentioned_brands": [
+      "ViewSonic"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3149,
     "source_name": "投影時代",
     "title_zh": "200台極米泰山系列雙色激光投影機進駐河南科技大學，落地高教商用場景",
