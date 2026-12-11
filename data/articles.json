@@ -1,5 +1,101 @@
 [
   {
+    "id": 3158,
+    "source_name": "投影時代",
+    "title_zh": "丫伯推出 L3 智能投影仪：搭载 OmniClarity 侧投技术與 1,200 ISO 流明",
+    "summary_zh": "智能投影品牌丫伯（Yaber）於2026年12月10日推出新品 L3 智能投影仪。该机型搭载自研 OmniClarity 侧投调校技术，支持最高 ±30° 侧投且边角不发虚；具备 1,200 ISO 流明亮度并通过 SGS 认证，支持原生 1080P、HDR10 及 4K 解码。内建自动对焦与梯形校正，配备双 JBL 扬声器并支持杜比音效，运行噪音低於 30 分贝。机身提供 HDMI 2.0 接口，目前已在亚马逊旗舰店及官网开售。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/213055182178.shtml",
+    "publish_date": "2026-12-12",
+    "keywords": [
+      "丫伯",
+      "Yaber",
+      "L3",
+      "智能投影仪",
+      "SGS認證",
+      "OmniClarity",
+      "側投"
+    ],
+    "mentioned_brands": [
+      "丫伯",
+      "Yaber",
+      "JBL"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3162,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "ZOL推薦2026年度原生豎屏投影：堅果Migo投影儀",
+    "summary_zh": "中關村在線（ZOL）發布「2026年度推薦產品」名單，堅果（JMGO）Migo投影儀獲選為「年度原生豎屏投影」。該產品獲獎主因在於其創新的360度全景智能投影設計，突破了傳統投影設備的形態限制，為用戶提供更靈活的觀影與互動體驗。此獎項肯定了堅果在投影產品形態創新上的努力，展現了原生豎屏顯示技術在投影領域的應用潛力。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1281/12819099.html",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "堅果",
+      "Migo",
+      "豎屏投影",
+      "ZOL",
+      "年度推薦"
+    ],
+    "mentioned_brands": [
+      "堅果",
+      "JMGO"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3161,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "優派 LX720-4K Ultra 獲選 ZOL 2026年度畫質旗艦投影機",
+    "summary_zh": "ZOL中關村線上發布2026年度推薦產品，優派（ViewSonic）LX720-4K Ultra 投影機榮獲「2026年度畫質旗艦投影機」獎項。該產品在畫質表現上獲得評審肯定，為2026年度市場上的優秀科技投影機代表。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1281/12819090.html",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "優派",
+      "LX720-4K Ultra",
+      "投影機",
+      "旗艦",
+      "ZOL"
+    ],
+    "mentioned_brands": [
+      "優派",
+      "ViewSonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3160,
+    "source_name": "ProjectorScreen",
+    "title_zh": "madVR Envy 3.0韌體更新推出，為不支援杜比視界之投影機帶來杜比視界處理能力",
+    "summary_zh": "madVR Labs於2026年12月10日發布免費的Envy 3.0韌體更新，使旗下的Envy系列視訊處理器（包含入門款Core）成為目前唯一內建官方授權杜比視界處理能力的獨立視訊處理器家族。該更新讓未內建杜比視界支援的投影機與顯示設備，透過處理器在顯示端前端進行杜比視界處理，提供「杜比視界動態對應」、「Envy動態對應（DTM）」以及結合兩者優勢的「混合式DTM」三種HDR處理模式。此外，該更新還帶來基於瀏覽器的控制介面、Genlock，以及針對支援型號的次像素投影機對齊、視訊穩定與針對30 fps遊戲的MotionAI等功能。",
+    "category": "技術動態",
+    "importance": 4,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/madvr-envy-3-0-dolby-vision-processing-projectors",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "madVR Envy 3.0",
+      "Dolby Vision",
+      "視訊處理器",
+      "HDR Tone Mapping",
+      "韌體更新"
+    ],
+    "mentioned_brands": [
+      "madVR Labs",
+      "Samsung",
+      "Dolby"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3154,
     "source_name": "DigiTimes",
     "title_zh": "中國AI PCB熱潮面臨至2028年的設備工具瓶頸",
