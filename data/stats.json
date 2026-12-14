@@ -1,14 +1,14 @@
 {
-  "total_articles": 2186,
+  "total_articles": 2198,
   "total_sources": 35,
   "by_source": {
     "Reddit r/projectors": 920,
-    "ZOL投影機頻道": 709,
+    "ZOL投影機頻道": 719,
     "ProjectorReviews": 121,
     "ProjectorCentral": 71,
     "ProjectorScreen": 69,
-    "投影時代": 62,
-    "DigiTimes": 50,
+    "投影時代": 63,
+    "DigiTimes": 51,
     "當貝Dangbei官方": 49,
     "XGIMI官方": 33,
     "ZNDS投影頻道": 25,
@@ -40,17 +40,17 @@
   },
   "by_category": {
     "供應鏈": 51,
-    "市場數據": 205,
-    "技術動態": 258,
-    "新品發布": 1672
+    "市場數據": 210,
+    "技術動態": 259,
+    "新品發布": 1678
   },
-  "latest_publish_date": "2026-12-12",
+  "latest_publish_date": "2026-12-15",
   "link_check": {
     "by_status": {
       "blocked": 651,
       "dead": 6,
       "ok": 972,
-      "unchecked": 1417
+      "unchecked": 1429
     },
     "last_checked_at": "2026-10-01T07:21:50.171791+00:00"
   }
