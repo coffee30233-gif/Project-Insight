@@ -149,7 +149,9 @@ jobs:
 
       - name: git commit + push（data/ 和 reports/）
         id: commit
-        if: always() && steps.restore.outcome == 'success'
+        # 測試執行（有填 test_email）只寄信給自己，不把重新產生的週報推上去——
+        # Gemini 每次寫的內容不同，推上去網站就跟訂閱戶收到的那份對不起來。
+        if: always() && steps.restore.outcome == 'success' && !github.event.inputs.test_email
         continue-on-error: true
         run: |
           git config user.name "projector-insight-bot"
