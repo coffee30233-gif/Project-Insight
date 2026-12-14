@@ -20,6 +20,11 @@ on:
         description: '測試用：只寄給這個信箱（留空 = 寄給全部訂閱戶）'
         required: false
         default: ''
+      skip_if_sent:
+        description: '本週已寄過就跳過（給外部排程如 n8n 用；手動按 Run workflow 不用勾）'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -41,9 +46,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT: ${{ github.event_name }}
+          SKIP_IF_SENT: ${{ github.event.inputs.skip_if_sent }}
         run: |
-          # 手動觸發一律執行（你按 Run workflow 就是要跑）
-          if [ "$EVENT" = "workflow_dispatch" ]; then
+          # 手動觸發一律執行（你按 Run workflow 就是要跑）；外部排程（n8n）帶
+          # skip_if_sent=true 時，跟排程一樣要先檢查，避免 GitHub 排程已寄過又寄一次。
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$SKIP_IF_SENT" != "true" ]; then
             echo "手動觸發，不檢查，直接執行"
             echo "already_sent=false" >> "$GITHUB_OUTPUT"
             exit 0
