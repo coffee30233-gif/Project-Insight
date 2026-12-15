@@ -1,5 +1,28 @@
 [
   {
+    "id": 3180,
+    "source_name": "Epson官方",
+    "title_zh": "Epson 開始出貨 PowerLite L320FG 與 L370EG 超便攜雷射投影機",
+    "summary_zh": "Epson 於 2026 年 12 月 15 日宣佈，正式開始出貨全新 PowerLite 系列的前兩款機種 PowerLite L320FG 與 L370EG。此系列主打超便攜設計，專為教室、會議室及沉浸式空間等應用場景所打造，旨在提供更高解析度、更亮亮度以及更大的投影畫面尺寸。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://news.epson.com/news/powerlite-projector-l320fg-l370eg-shipping",
+    "publish_date": "2026-12-15",
+    "keywords": [
+      "Epson",
+      "PowerLite",
+      "L320FG",
+      "L370EG",
+      "雷射投影機",
+      "超便攜"
+    ],
+    "mentioned_brands": [
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3164,
     "source_name": "投影時代",
     "title_zh": "光峰科技以激光投影點亮深圳APEC光影秀，AIMapper技術大幅提升效率",
