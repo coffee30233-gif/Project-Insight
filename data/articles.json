@@ -1,5 +1,24 @@
 [
   {
+    "id": 3186,
+    "source_name": "DigiTimes",
+    "title_zh": "歐洲轉向電子廢棄物以挑戰中國關鍵礦產主導地位，但處理仍是瓶頸",
+    "summary_zh": "歐洲正試圖透過回收電子廢棄物來降低對中國關鍵礦產的依賴，然而相關材料的實際處理技術與產能仍面臨瓶頸。",
+    "category": "供應鏈",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html",
+    "publish_date": "2026-12-19",
+    "keywords": [
+      "電子廢棄物",
+      "關鍵礦產",
+      "歐洲",
+      "供應鏈"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3180,
     "source_name": "Epson官方",
     "title_zh": "Epson 開始出貨 PowerLite L320FG 與 L370EG 超便攜雷射投影機",
