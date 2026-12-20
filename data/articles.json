@@ -1,5 +1,41 @@
 [
   {
+    "id": 3189,
+    "source_name": "投影時代",
+    "title_zh": "CES 2027 展前速遞：海信、極米、紐珀光電等大廠投影與顯示新品搶先看",
+    "summary_zh": "CES 2027 展會將於 2027 年 1 月 6 日至 9 日登場，多家顯示與投影大廠提前釋出新品資訊。海信將展出採用 RGB 三色激光路線的新一代激光投影；極米透過子品牌 MakeZen 跨足桌面激光雕刻機，將光學投影技術應用於實物定位；紐珀光電（Aurzen）推出 ZIP Pro 三折式 1080p 口袋投影，厚度僅 10.77mm 並具備 200 ANSI 流明；Magcubic 則發表同時支援 Google TV OS 與 Roku TV OS 的雙系統投影機，展現投影產業在便携化與系統差異化的最新發展趨勢。",
+    "category": "新品發布",
+    "importance": 4,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/273326599491.shtml",
+    "publish_date": "2026-12-20",
+    "keywords": [
+      "CES 2027",
+      "激光投影",
+      "口袋投影",
+      "海信",
+      "極米",
+      "三色激光",
+      "便攜投影"
+    ],
+    "mentioned_brands": [
+      "海信",
+      "極米",
+      "Aurzen",
+      "紐珀光電",
+      "Magcubic",
+      "TCL",
+      "惠科",
+      "天馬",
+      "三星",
+      "LG",
+      "友達光電",
+      "京瓷",
+      "聯想"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3186,
     "source_name": "DigiTimes",
     "title_zh": "歐洲轉向電子廢棄物以挑戰中國關鍵礦產主導地位，但處理仍是瓶頸",
