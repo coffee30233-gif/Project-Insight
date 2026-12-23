@@ -1,5 +1,52 @@
 [
   {
+    "id": 3198,
+    "source_name": "ProjectorScreen",
+    "title_zh": "建構家庭劇院的平均成本與費用解析",
+    "summary_zh": "本文探討打造私人家庭劇院的整體花費，指出平均成本約落在1萬至5萬美元之間，最常見的金額約為1.7萬美元。費用多寡取決於空間大小、設備品質、裝潢隔音、安裝工資以及是否為全新增建。若從零開始增建房間，每平方英尺約需80至200美元。專家建議透過改造現有空間或DIY來節省預算，但涉及電力等安全工程仍應委託專業人員。",
+    "category": "市場數據",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/how-much-does-a-home-theater-room-cost",
+    "publish_date": "2026-12-23",
+    "keywords": [
+      "家庭劇院",
+      "建置成本",
+      "劇院裝修",
+      "影音設備"
+    ],
+    "mentioned_brands": [
+      "HomeAdvisor"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3199,
+    "source_name": "ProjectorScreen",
+    "title_zh": "Epson LS12000 與 QB1000 對決 JVC NZ800：高階家用投影機規格與選購指南",
+    "summary_zh": "本文深入比較 Epson LS12000、Epson QB1000 與 JVC NZ800 三款高階家用雷射投影機。Epson LS12000 適合中型螢幕與具備鏡頭彈性需求的用戶；Epson QB1000 提供 3,300 流明高亮度、動態色調對應與 4K 120Hz 遊戲支援，適合大螢幕或微光環境；JVC NZ800 採用原生 4K D-ILA 面板與 Frame Adapt HDR，擁有極佳黑階表現，最適全暗專用劇院。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/epson-ls12000-vs-epson-qb1000-vs-jvc-nz800-projector-comparison",
+    "publish_date": "2026-12-22",
+    "keywords": [
+      "Epson",
+      "JVC",
+      "LS12000",
+      "QB1000",
+      "NZ800",
+      "4K投影機",
+      "雷射投影機",
+      "規格比較"
+    ],
+    "mentioned_brands": [
+      "Epson",
+      "JVC"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3196,
     "source_name": "投影時代",
     "title_zh": "投資5億元，銳影全球總部項目在溫江主體完工：年產200萬台投影、300萬台光機",
@@ -122,6 +169,80 @@
     "link_status": null
   },
   {
+    "id": 3201,
+    "source_name": "ProjectorScreen",
+    "title_zh": "極米 XGIMI TITAN Noir Max 投影機最佳銀幕推薦：依空間挑選指南",
+    "summary_zh": "ProjectorScreen 針對極米 XGIMI TITAN Noir Max 4K RGB 鐳射投影機（具備 7000 ISO 流明與 10000:1 原生對比度）提出銀幕搭配建議。若為明亮客廳環境，推薦具備 0.6 增益與 170 度視角的 Spectra Shadowscape 灰色抗光幕；若為全暗專用劇院，則推薦具備抗斑點塗層的 Spectra Element Gray 0.9 增益霧灰銀幕。同時提醒用家應避開超短焦銀幕。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/best-screen-for-xgimi-titan-noir-max",
+    "publish_date": "2026-12-21",
+    "keywords": [
+      "XGIMI TITAN Noir Max",
+      "Spectra Shadowscape",
+      "Spectra Element Gray",
+      "RGB鐳射投影機",
+      "抗光幕"
+    ],
+    "mentioned_brands": [
+      "XGIMI",
+      "Spectra",
+      "ProjectorScreen"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3200,
+    "source_name": "ProjectorScreen",
+    "title_zh": "最佳投影機推薦：各空間適用機型精選指南",
+    "summary_zh": "ProjectorScreen網站發布2026年各空間最佳投影機推薦指南。其中海信Hisense C3 Ultra Max在2026年生活風格投影機對決中奪下五個獎項，具備5000高流明與三雷射光源，獲選為客廳首選；超短焦投影機則推薦海信PX4-Pro（3500流明）；而專屬暗室劇院則推薦具備原生4K LCoS畫質與2300流明的JVC DLA-NZ700。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/best-projectors",
+    "publish_date": "2026-12-21",
+    "keywords": [
+      "投影機推薦",
+      "Hisense C3 Ultra Max",
+      "Hisense PX4-Pro",
+      "JVC DLA-NZ700",
+      "三雷射投影機",
+      "超短焦投影機"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "JVC",
+      "Anker"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3202,
+    "source_name": "ProjectorScreen",
+    "title_zh": "soundcore Nebula X1 Pro 評測：適合戶外電影之夜的移動式投影系統",
+    "summary_zh": "soundcore Nebula X1 Pro 在 2026 年生活投影機評選中獲得「最佳便攜獎」，儘管其重量達 72.4 磅，但因整合了 7.1.4 Dolby Atmos 音響系統而具備高度移動價值。在技術規格方面，該機型支援 HDR10 與 Dolby Vision，工廠色彩準確度表現優異，SDR 與 HDR10 模式下的 ΔITP 平均值為 6.7。然而，在日間亮度測試中，其得分為 5.8，遜於 XGIMI 與 Hisense 的競品。評審團給予其音質滿分 10 分，認為其適合戶外聚會或臨時搭建影院。雖然對比度與黑位表現（4.8 分）尚有進步空間，但其 24p 動態影像表現（7.7 分）相當出色，是一款適合在夜晚觀影的移動式劇院解決方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/soundcore-nebula-x1-pro-review",
+    "publish_date": "2026-12-20",
+    "keywords": [
+      "soundcore",
+      "Nebula X1 Pro",
+      "雷射投影機",
+      "Dolby Vision",
+      "Dolby Atmos",
+      "投影機評測"
+    ],
+    "mentioned_brands": [
+      "soundcore",
+      "XGIMI",
+      "Hisense"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3189,
     "source_name": "投影時代",
     "title_zh": "CES 2027 展前速遞：海信、極米、紐珀光電等大廠投影與顯示新品搶先看",
@@ -177,6 +298,100 @@
     "link_status": null
   },
   {
+    "id": 3203,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信PX3-Pro的最佳抗光幕推薦：依房間類型挑選",
+    "summary_zh": "針對海信Hisense PX3-Pro三色雷射4K超短焦投影機，ProjectorScreen網站推薦了多款專用抗光幕（ALR Screen）。一般客廳首選Spectra Vantage固定框抗光幕，具備抗頂光特性與0.5增益；若需隱藏式設計，100至120吋可選擇Spectra Phoenix地升式電動抗光幕，133與150吋大尺寸則推薦Spectra Equinox。文章並提醒應避開長焦專用抗光幕，以免因超短焦由下往上的投射角度而導致畫面泛白。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/best-screen-for-hisense-px3-pro",
+    "publish_date": "2026-12-18",
+    "keywords": [
+      "Hisense PX3-Pro",
+      "ALR Screen",
+      "Spectra Vantage",
+      "Spectra Phoenix",
+      "Spectra Equinox",
+      "超短焦投影機"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "Spectra"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3204,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 Hisense XR10 投影機評測：憑藉優秀鏡頭與 HDR 表現脫穎而出",
+    "summary_zh": "在 2026 年生活投影機評選（Lifestyle Projector Showdown）中，海信 Hisense XR10 以 8.21 分的微弱優勢位居綜合評分榜首。該機型在 HDR 色調映射（8.9 分）及細節銳利度（8.1 分）方面表現優異，特別是在處理高光細節保留上獲得評審肯定。硬體方面，XR10 具備較廣的變焦範圍與兩軸鏡頭位移功能，適合固定安裝；實測在 HDR Theater 模式下亮度可達約 4,800 流明，具備充足的光輸出儲備。儘管在色彩精準度（ΔITP 21.5）上略遜於 XGIMI HORIZON 30 Ultra Max，且部分 HDR 紅色表現略顯過飽和，但其整體自然感與光學素質仍使其成為高階生活投影機的強勁競爭者。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-xr10-review",
+    "publish_date": "2026-12-17",
+    "keywords": [
+      "Hisense",
+      "XR10",
+      "投影機評測",
+      "HDR",
+      "生活投影機"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "XGIMI"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3205,
+    "source_name": "ProjectorScreen",
+    "title_zh": "明亮客廳投影機採購指南：ProjectorScreen 推薦 2026 年最佳機種",
+    "summary_zh": "ProjectorScreen 發布 2026 年明亮客廳投影機採購指南，強調在明亮環境中，抗光幕（ALR）與高亮度投影機的搭配至關重要。文章綜合第四屆 UST 秀展與 2026 生活投影機秀展評測結果，推薦多款重點機型，包含具備 5,500 ANSI 流明的 Hisense L9Q Pro、採用 3LCD 技術且達 4,500 流明的 Epson QS100B，以及 3,500 ANSI 流明的 Hisense PX4 Pro，提供消費者在不同環境光下的最佳搭配方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/best-projector-for-bright-room",
+    "publish_date": "2026-12-16",
+    "keywords": [
+      "投影機推薦",
+      "抗光幕",
+      "超短焦投影機",
+      "雷射投影機",
+      "ANSI流明"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "Epson",
+      "Spectra"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3206,
+    "source_name": "ProjectorScreen",
+    "title_zh": "超短焦抗光幕完整指南：原理、挑選要點與產品介紹",
+    "summary_zh": "本文介紹超短焦抗光幕（UST ALR Screen）的運作原理，其特殊表面專門設計用來接收來自下方的大角度投射光，並有效阻擋來自天花板的環境光，使超短焦投影機在明亮客廳中也能展現鮮明畫質。文章同時列舉 Spectra Projection 旗下多款代表性產品，包含提供固定框型的 Vantage 120 吋（0.5 增益、150 度視角）、具備電動地升設計的 Phoenix 120 吋，以及主打超大尺寸的 Equinox 133 吋與 150 吋機種（0.7 增益、160 度視角），供消費者依據觀影視角、空間收納需求與尺寸進行挑選。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/ust-alr-screen-guide",
+    "publish_date": "2026-12-15",
+    "keywords": [
+      "UST ALR Screen",
+      "超短焦抗光幕",
+      "Spectra Projection",
+      "Vantage 120",
+      "Phoenix 120",
+      "Equinox 133"
+    ],
+    "mentioned_brands": [
+      "Spectra Projection"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3180,
     "source_name": "Epson官方",
     "title_zh": "Epson 開始出貨 PowerLite L320FG 與 L370EG 超便攜雷射投影機",
@@ -219,6 +434,30 @@
     ],
     "mentioned_brands": [
       "光峰科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3207,
+    "source_name": "ProjectorScreen",
+    "title_zh": "極米 HORIZON 30 Ultra Max 投影機評測：色彩準確度表現亮眼",
+    "summary_zh": "本文評測了極米 XGIMI HORIZON 30 Ultra Max 家用與遊戲投影機，該機在2026年生活風格投影機評比中，未校正前的SDR、HDR10與杜比視界色準表現優異。在SDR模式下，導演模式（Filmmaker Mode）的灰階與色彩誤差表現極佳；經手動校正後，暗部細節與BT.1886伽瑪追蹤表現大幅提升，色彩與灰階誤差進一步降低，為追求準確色彩的用戶提供極佳的參考價值。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/xgimi-horizon-30-ultra-max-review",
+    "publish_date": "2026-12-14",
+    "keywords": [
+      "XGIMI",
+      "HORIZON 30 Ultra Max",
+      "投影機評測",
+      "色彩準確度",
+      "Filmmaker Mode",
+      "色準"
+    ],
+    "mentioned_brands": [
+      "XGIMI",
+      "極米"
     ],
     "link_status": null
   },
@@ -467,6 +706,33 @@
     "link_status": null
   },
   {
+    "id": 3208,
+    "source_name": "ProjectorScreen",
+    "title_zh": "2026年預算型投影機推薦：按價格區間精選機型指南",
+    "summary_zh": "ProjectorScreen 針對預算型投影機市場進行分析，指出即使在入門價位，現代投影機仍能提供百吋清晰影像。隨著價格提升，差異主要體現在暗部細節處理、安裝靈活性及內建串流與音響功能。文中將產品分為三個區間：2,000美元以下推薦 Optoma GT3900UHD（4K雷射、4000流明）、Optoma UHZ58LV 及 Hisense C3 Pro（三色雷射、240Hz更新率）；2,000至2,500美元區間涵蓋 XGIMI Aura 2、Epson LS670 與 Hisense PX3-Pro 等超短焦（UST）機型；2,500至3,000美元區間則主打高亮度機種，包含 XGIMI Titan、HORIZON 30 Ultra Max 及 Hisense PX4-Pro。此指南旨在協助消費者根據預算與環境需求選擇合適的投影設備。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/best-budget-projectors",
+    "publish_date": "2026-12-13",
+    "keywords": [
+      "投影機",
+      "4K雷射",
+      "超短焦",
+      "Optoma",
+      "Hisense",
+      "XGIMI",
+      "Epson"
+    ],
+    "mentioned_brands": [
+      "Optoma",
+      "Hisense",
+      "XGIMI",
+      "Epson"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3158,
     "source_name": "投影時代",
     "title_zh": "丫伯推出 L3 智能投影仪：搭载 OmniClarity 侧投技术與 1,200 ISO 流明",
@@ -489,6 +755,33 @@
       "丫伯",
       "Yaber",
       "JBL"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3209,
+    "source_name": "ProjectorScreen",
+    "title_zh": "海信 C3 Ultra Max 榮獲 2026 年度生活投影機大獎冠軍",
+    "summary_zh": "在紐澤西州 Riverdale 舉辦的 2026 年生活投影機大獎（2026 Lifestyle Projector Showdown™）評測中，海信 C3 Ultra Max 投影機在明暗室環境的綜合評比皆拿下最高票。評審團指出其具備出色的預設銳利度、暗部細節與畫面立體感，在最佳整體畫質、最高性價比、暗室與客廳環境評比中表現優異，囊括整體畫質投票的 12 分中 11 分。雖然 XGIMI HORIZON 30 Ultra Max 在色彩精準度測試中表現更佳，但海信 C3 Ultra Max 憑藉整體視覺感染力贏得評審青睞。",
+    "category": "市場數據",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/hisense-c3-ultra-max-review",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "Hisense",
+      "C3 Ultra Max",
+      "Lifestyle Projector Showdown",
+      "海信",
+      "智慧投影機",
+      "評測"
+    ],
+    "mentioned_brands": [
+      "Hisense",
+      "海信",
+      "XGIMI",
+      "極米",
+      "Spectra Projection"
     ],
     "link_status": null
   },
@@ -615,6 +908,26 @@
     "link_status": null
   },
   {
+    "id": 3210,
+    "source_name": "ProjectorScreen",
+    "title_zh": "家庭劇院架設指南：從空間規劃到投影機安裝的八個步驟",
+    "summary_zh": "本文提供家庭劇院架設的完整八步驟指南，強調按順序規劃能避免昂貴錯誤。重點包含挑選合適房間、控制環境光源、決定座位距離與螢幕尺寸、選擇投影機及布幕（如超短焦與抗光幕）、規劃音響與線材配置，最後進行系統校正。文章透過具體建議協助消費者打造最佳觀影體驗，並推薦使用投影機計算機來精算尺寸、視角及投射距離。",
+    "category": "技術動態",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/home-theater-setup-guide",
+    "publish_date": "2026-12-09",
+    "keywords": [
+      "家庭劇院",
+      "投影機安裝",
+      "抗光幕",
+      "超短焦投影機",
+      "空間規劃"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3157,
     "source_name": "AV Network",
     "title_zh": "ViewSonic 發布 WPD-900 無線螢幕投屏套件",
@@ -687,6 +1000,27 @@
       "愛普生",
       "NEC"
     ],
+    "link_status": null
+  },
+  {
+    "id": 3211,
+    "source_name": "ProjectorScreen",
+    "title_zh": "投影機銀幕終極購買指南：尺寸、比例與表面材質挑選重點",
+    "summary_zh": "本文為投影機銀幕的綜合購買指南，旨在協助消費者避免選購盲點。內容涵蓋四大核心選購要點：首先是尺寸與比例，建議家庭劇院採用約36度視角，並依觀看內容選擇16:9、Cinemascope或16:10比例；其次為表面品質，強調4K投影機需搭配平滑的專用4K銀幕以維持銳利度，應避免使用白牆或床單；最後提及針對環境光設計的ALR與CLR抗光幕等特殊應用，幫助用戶在各種居家、辦公或戶外場景中挑選最匹配的投影設備。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/projector-screen-guide",
+    "publish_date": "2026-12-08",
+    "keywords": [
+      "投影幕",
+      "購買指南",
+      "銀幕尺寸",
+      "長寬比",
+      "4K投影幕",
+      "抗光幕ALR"
+    ],
+    "mentioned_brands": [],
     "link_status": null
   },
   {
