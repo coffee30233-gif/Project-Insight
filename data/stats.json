@@ -1,9 +1,9 @@
 {
-  "total_articles": 2221,
+  "total_articles": 2222,
   "total_sources": 35,
   "by_source": {
     "Reddit r/projectors": 920,
-    "ZOL投影機頻道": 720,
+    "ZOL投影機頻道": 721,
     "ProjectorReviews": 121,
     "ProjectorScreen": 83,
     "ProjectorCentral": 71,
@@ -42,15 +42,15 @@
     "供應鏈": 53,
     "市場數據": 213,
     "技術動態": 262,
-    "新品發布": 1693
+    "新品發布": 1694
   },
-  "latest_publish_date": "2026-12-23",
+  "latest_publish_date": "2026-12-25",
   "link_check": {
     "by_status": {
       "blocked": 651,
       "dead": 6,
       "ok": 972,
-      "unchecked": 1466
+      "unchecked": 1469
     },
     "last_checked_at": "2026-10-01T07:21:50.171791+00:00"
   }
