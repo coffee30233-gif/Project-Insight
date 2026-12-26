@@ -1,5 +1,5 @@
 {
-  "total_articles": 2222,
+  "total_articles": 2223,
   "total_sources": 35,
   "by_source": {
     "Reddit r/projectors": 920,
@@ -8,7 +8,7 @@
     "ProjectorScreen": 83,
     "ProjectorCentral": 71,
     "投影時代": 69,
-    "DigiTimes": 52,
+    "DigiTimes": 53,
     "當貝Dangbei官方": 49,
     "XGIMI官方": 33,
     "ZNDS投影頻道": 25,
@@ -39,18 +39,18 @@
     "AVS Forum": 1
   },
   "by_category": {
-    "供應鏈": 53,
+    "供應鏈": 54,
     "市場數據": 213,
     "技術動態": 262,
     "新品發布": 1694
   },
-  "latest_publish_date": "2026-12-25",
+  "latest_publish_date": "2026-12-26",
   "link_check": {
     "by_status": {
       "blocked": 651,
       "dead": 6,
       "ok": 972,
-      "unchecked": 1469
+      "unchecked": 1481
     },
     "last_checked_at": "2026-10-01T07:21:50.171791+00:00"
   }

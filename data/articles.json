@@ -1,5 +1,24 @@
 [
   {
+    "id": 3216,
+    "source_name": "DigiTimes",
+    "title_zh": "分析：電力而非晶片，可能成為美國下一個AI瓶頸",
+    "summary_zh": "本文指出，隨著人工智慧基礎設施持續擴張，美國未來面臨的主要瓶頸可能不再是晶片供應短缺，而是龐大的電力需求與能源供應能否跟上，這將對相關高科技與半導體產業發展帶來深遠影響。",
+    "category": "供應鏈",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
+    "publish_date": "2026-12-26",
+    "keywords": [
+      "AI基礎設施",
+      "電力供應",
+      "美國",
+      "半導體"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3215,
     "source_name": "ZOL投影機頻道",
     "title_zh": "家用投影怎麼選？優派LX720-4KC Ultra，三色激光4K大屏娛樂一步到位",
