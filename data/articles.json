@@ -1,5 +1,50 @@
 [
   {
+    "id": 3234,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "不只是把客廳變成電影院：優派 LX720-4K C Ultra 多元家庭娛樂體驗",
+    "summary_zh": "優派推出LX720-4K C Ultra投影機，強調其能為家庭娛樂帶來更多元的使用方式。相較於電視，投影機能提供百吋級別的大畫面，滿足觀看電影、朋友聚會觀賞賽事與影片分享的需求，亦可連接遊戲主機提供大螢幕遊戲體驗。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1288/12883259.html",
+    "publish_date": "2026-12-28",
+    "keywords": [
+      "優派",
+      "LX720-4K C Ultra",
+      "家用投影機",
+      "4K投影機"
+    ],
+    "mentioned_brands": [
+      "優派",
+      "ViewSonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3233,
+    "source_name": "DigiTimes",
+    "title_zh": "2027年AI投資轉向互連技術，Lightmatter警告將面臨雷射與光纖短缺",
+    "summary_zh": "Lightmatter指出，隨著AI投資在2027年轉向互連技術，市場將面臨雷射與光纖短缺的挑戰。這反映了資料中心與運算晶片間光學傳輸需求的快速增長，對上游光通訊元件供應鏈造成壓力。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261228PD202/laser-2027-ai-applications-lightmatter-investment.html",
+    "publish_date": "2026-12-28",
+    "keywords": [
+      "Lightmatter",
+      "AI",
+      "互連技術",
+      "雷射",
+      "光纖",
+      "光通訊"
+    ],
+    "mentioned_brands": [
+      "Lightmatter"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3216,
     "source_name": "DigiTimes",
     "title_zh": "分析：電力而非晶片，可能成為美國下一個AI瓶頸",
