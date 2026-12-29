@@ -1,5 +1,474 @@
 [
   {
+    "id": 3271,
+    "source_name": "ProjectorReviews",
+    "title_zh": "Spectra Shadowscape 抗光幕評測",
+    "summary_zh": "Projector Reviews 針對 Spectra Shadowscape 抗光幕進行評測。該款 0.6 增益的灰色布幕建議售價由 999 美元起跳，具備抑制 RGB 雷射散斑、抵抗環境光以及深化黑色表現的特性，專為短焦或雷射投影機搭配設計，能有效提升實際投影畫面的對比度與色彩純淨度。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorreviews.com/spectra-shadowscape-alr-screen-review/",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "抗光幕",
+      "ALR screen",
+      "Spectra Shadowscape",
+      "雷射散斑",
+      "布幕評測"
+    ],
+    "mentioned_brands": [
+      "Spectra"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3255,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-WX3401 會議室熱銷投影機特價促銷 3299 元",
+    "summary_zh": "松下 PT-WX3401 投影機近期在經銷商易仁科技展開特價促銷活動，優惠價為人民幣 3299 元。該機型定位於會議室使用，商家位於北京市海淀區知春路理想大廈，提供實地諮詢與選購服務，適合有採購需求的商務用戶關注。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905136.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-WX3401",
+      "投影機",
+      "促銷價格",
+      "會議室投影機"
+    ],
+    "mentioned_brands": [
+      "松下"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3254,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-WX3201 投影機特價促銷 2899 元",
+    "summary_zh": "松下 PT-WX3201 投影機於通路商「易仁科技」展開特價促銷活動，優惠價為人民幣 2899 元。商家地址位於北京市海淀區知春路 111 號理想大廈 10 層 1003 室，提供有興趣的消費者前往諮詢選購。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905135.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-WX3201",
+      "投影機行情",
+      "促銷"
+    ],
+    "mentioned_brands": [
+      "松下"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3253,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-WX4201 投影機促銷特價 6099 元",
+    "summary_zh": "松下 PT-WX4201 投影機於通路商「易仁科技」展開特價促銷活動，優惠價格為人民幣 6099 元。商家地址位於北京市海淀區知春路 111 號理想大廈 10 層 1003 室，提供有採購需求的消費者前往現場諮詢選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905134.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-WX4201",
+      "投影機",
+      "促銷",
+      "售價"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3252,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-P20C 投影機，辦公優選機型",
+    "summary_zh": "松下 PT-P20C 辦公投影機近日在商家易仁科技進行特價促銷，優惠價為 9999 元人民幣。該機型主打 3LCD 臻彩技術，支援白天直投，並通過低藍光認證，適合辦公商務應用。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905130.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-P20C",
+      "3LCD",
+      "商用投影機",
+      "促銷價"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3251,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-P30C 投影機特價促銷，高性價比 4K 雷射機種亮相",
+    "summary_zh": "松下 PT-P30C 投影機近日於經銷商「易仁科技」展開特價促銷活動，優惠售價為 9999 元人民幣。該款產品主打高性價比，具備 4K 超清解析度、雷射光源以及金屬機身等產品亮點，吸引關注高畫質家庭劇院或商務投影應用的消費者目光。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905125.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-P30C",
+      "雷射光源",
+      "4K投影機",
+      "投影機促銷"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3250,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-P31C 投影機元旦特惠促銷價 12899 元",
+    "summary_zh": "松下 PT-P31C 投影機近日在通路商「易仁科技」展開元旦特惠活動，特價促銷優惠價為 12899 元人民幣。該款投影機主打 4K 超清解析度、雷射光源以及金屬機身等產品亮點，實體店家位於北京市海淀區，提供有興趣的消費者進行選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905118.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-P31C",
+      "投影機",
+      "雷射光源",
+      "4K"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3249,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-LMZ425NC 激光投影機元旦特惠促銷中",
+    "summary_zh": "松下 PT-LMZ425NC 智能激光投影機近日於北京商家「易仁科技」展開元旦特惠促銷活動，優惠售價為人民幣 13888 元。該款投影機主要定位於商務辦公市場，具備智能與激光光源等產品亮點，提供有採購需求的企業用戶參考選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905116.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-LMZ425NC",
+      "激光投影機",
+      "商務投影",
+      "特惠促銷"
+    ],
+    "mentioned_brands": [
+      "松下"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3248,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "松下 PT-GMZ510C 投影機元旦特惠促銷價 29999 元",
+    "summary_zh": "松下旗下 PT-GMZ510C 投影機近期在經銷商易仁科技展開元旦特惠促銷活動，優惠價為人民幣 29999 元。該款產品主打 WUXGA 高畫質解析度與雷射光源技術，主打具備白天開窗也能直接投射的高亮度與清晰顯示優勢，鎖定政府及企業用戶的辦公設備煥新需求，提供具市場競爭力的採購價格。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905113.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "松下",
+      "PT-GMZ510C",
+      "雷射投影機",
+      "WUXGA",
+      "政企採購"
+    ],
+    "mentioned_brands": [
+      "松下",
+      "Panasonic"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3247,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C5 Ultra 旗艦版投影機促銷 1999 元",
+    "summary_zh": "大眼橙 C5 Ultra 旗艦版投影機近日於經銷商「易仁科技」展開特價促銷活動，優惠價為人民幣 1999 元。該款投影機主打輕奢外觀設計，具備精准入幕與畫面方正清晰等產品亮點，提供消費者具性價比的選購選擇。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905109.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "大眼橙",
+      "C5 Ultra",
+      "旗艦版",
+      "投影機",
+      "促銷"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3246,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C5 Ultra 高亮版投影機年貨促銷 1799 元",
+    "summary_zh": "中國通路市場傳出大眼橙 C5 Ultra 高亮版投影機正進行促銷活動，經銷商「易仁科技」給出 1799 元的特惠價格。該款產品主打輕奢外觀設計，並具備精準入幕與畫面方正清晰等功能亮點，適逢年貨採購檔期吸引消費者關注。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905107.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "大眼橙",
+      "C5 Ultra",
+      "高亮版",
+      "投影機行情",
+      "促銷"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3245,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙 C3 Ultra 投影機元旦促銷優惠價 2199 元",
+    "summary_zh": "大眼橙 C3 Ultra 智慧投影機近日於中關村線上商家「易仁科技」展開元旦特價促銷，優惠售價為 2199 元人民幣。該款產品主打家庭觀影娛樂應用，並具備高效散熱與低噪音運作等核心亮點，提供消費者具性價比的選購選擇。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905094.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "大眼橙",
+      "C3 Ultra",
+      "投影機",
+      "促銷",
+      "價格"
+    ],
+    "mentioned_brands": [
+      "大眼橙",
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3244,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "大眼橙C5 Pro投影機節日特價促銷優惠價1106元",
+    "summary_zh": "大眼橙C5 Pro投影機近日於經銷商易仁科技展開特價促銷活動，優惠價格為人民幣1106元。該款投影機主打清晰畫質、畫面矯正以及專業護眼功能，吸引消費者關注，為節日送禮或選購的好選擇。",
+    "category": "新品發布",
+    "importance": 1,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12905087.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "大眼橙",
+      "C5 Pro",
+      "投影機",
+      "特價促銷"
+    ],
+    "mentioned_brands": [
+      "大眼橙"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3243,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技YR-YP7803投影機促銷，售價99999元",
+    "summary_zh": "易仁科技推出YR-YP7803投影機產品，目前已在通路商展開特價促銷活動，優惠價格為新台幣或人民幣99999元。該機型主打雷射光源技術，並具備梯形校正功能，強調操作方便與高效表現，提供給有需求的消費者參考選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904730.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "易仁科技",
+      "YR-YP7803",
+      "雷射光源",
+      "梯形校正",
+      "投影機促銷"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3242,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技推出YR-D110UB投影機，搭載DLP雙色激光與11000流明",
+    "summary_zh": "易仁科技推出全新YR-D110UB投影機，主要定位於政企優選機型。該機型具備DLP雙色激光光源、高達11000流明的亮度表現，以及電動鏡頭等硬體亮點。目前該產品已在核心合作夥伴易仁科技展開特價促銷，優惠價格定為99900元人民幣，提供商用及政企市場的高階投影解決方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904728.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "YR-D110UB",
+      "易仁科技",
+      "DLP雙色激光",
+      "11000流明",
+      "政企投影機"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3241,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技YR-JFH48UBST投影實力登場",
+    "summary_zh": "易仁科技推出全新YR-JFH48UBST雷射投影機，搭載0.65吋DMD晶片並具備超短焦投射能力。目前該款新品已於中关村在线商家「易仁科技（核心合作伙伴）」展開特價促銷，優惠售價為31900元人民幣，提供市場一項高效能的超短焦投影解決方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904727.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "易仁科技",
+      "YR-JFH48UBST",
+      "雷射投影機",
+      "超短焦",
+      "0.65吋DMD"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3240,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技YR-D45UB投影機政企特惠價10999元",
+    "summary_zh": "易仁科技推出的YR-D45UB投影機目前在經銷商「易仁科技(核心合作伙伴)」進行特價促銷活動，優惠價格為新台幣10999元人民幣。該機型定位為政企採購的優選好物，實體店面位於北京市海淀區知春路111號理想大厦10層1003室，提供有興趣的消費者前往現場洽詢選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904726.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "易仁科技",
+      "YR-D45UB",
+      "投影機行情",
+      "政企投影"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3239,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技YR-D200UAW投影機政企優選，特價促銷69萬元",
+    "summary_zh": "易仁科技推出全新YR-D200UAW工程投影機，主打政企採購市場，目前在核心合作商家進行特價促銷，優惠價為690,000元人民幣。該機型具備多項高階硬體規格，亮點包含採用DLP雙色激光光源技術、提供高達22,000流明的亮度，並搭載電動鏡頭，滿足大型會議與政企場域的專業投影需求。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904725.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "易仁科技",
+      "YR-D200UAW",
+      "雷射投影機",
+      "DLP投影機",
+      "高亮度投影機"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3238,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "易仁科技推出YR-580UST雷射短焦投影機，特價43999元",
+    "summary_zh": "易仁科技近期推出全新YR-580UST雷射短焦投影機，目前於經銷商處展開特價促銷，優惠售價為43999元人民幣。該款新機主打多項核心規格，包含採用雷射固態光源、配備0.44投射比的直投短焦鏡頭設計，並內建位置傳感功能，提供大畫面觀影的新選擇。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12904426.html",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "YR-580UST",
+      "易仁科技",
+      "雷射投影機",
+      "短焦投影",
+      "新品促銷"
+    ],
+    "mentioned_brands": [
+      "易仁科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3236,
+    "source_name": "投影時代",
+    "title_zh": "赢康科技助力伊犁智慧文旅城打造3D立体影像黑暗乘骑沉浸体验",
+    "summary_zh": "赢康科技深度参与新疆伊犁欢乐嘉年华智慧文旅城建设，承接“巧借芭蕉扇”沉浸式黑暗乘骑项目的全案设计与落地。该项目结合《西游记》火焰山经典情节，采用数十台赢康4K投影机搭建联弧幕、虚拟成像、牢笼幕等投影系统，融合六自由度动感车、環绕音响、舞台灯光及火焰、水雾等实景特效，并搭载Alcorn总控设备，为游客带来全方位的沉浸式视觉與感官体验。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/382664651945.shtml",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "赢康科技",
+      "黑暗乘骑",
+      "3D立体影像",
+      "4K投影機",
+      "文旅項目",
+      "沉浸式體驗"
+    ],
+    "mentioned_brands": [
+      "赢康科技"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3235,
+    "source_name": "投影時代",
+    "title_zh": "迪恒30000流明旗艦投影機點亮上海視覺藝術學院跨年光影秀",
+    "summary_zh": "上海視覺藝術學院第九屆跨年光影藝術秀於12月26日舉行，以53米高的弧形南樓立面作為巨型畫布。迪恒顯示出動30000流明旗艦演艺級激光工程投影機，克服戶外極寒低溫、環境光干擾與大畫幅異形曲面等挑戰。該設備搭載雙色激光光源、幾何校正、邊緣融合及BIC集群同步技術，精準呈現師生共創的數位影像。迪恒團隊全程駐守技術支援，成功守護大型戶外光影秀的穩定展演。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "http://www.pjtime.com/2026/12/382861198871.shtml",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "迪恒",
+      "激光工程投影機",
+      "30000流明",
+      "光影秀",
+      "上海視覺藝術學院",
+      "建築Mapping"
+    ],
+    "mentioned_brands": [
+      "迪恒"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3234,
     "source_name": "ZOL投影機頻道",
     "title_zh": "不只是把客廳變成電影院：優派 LX720-4K C Ultra 多元家庭娛樂體驗",
@@ -408,6 +877,48 @@
     "link_status": null
   },
   {
+    "id": 3267,
+    "source_name": "ProjectorCentral",
+    "title_zh": "Mornight將於CES 2027展示結合投影技術的Resta沉浸式健康床",
+    "summary_zh": "Mornight公司預計於CES 2027展會中，正式發表名為「Resta」的智慧調整床。該產品將投影機、投影幕、照明系統及音響設備整合於床體結構中，旨在透過視覺與聽覺的沉浸式體驗，營造出適合睡眠的場景。此項產品展示了投影技術在智慧家居與健康科技領域的跨界應用，將投影功能從傳統的影音娛樂延伸至個人化的睡眠輔助與環境營造，顯示出投影模組在非傳統顯示設備中的整合趨勢。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Maybe",
+    "url": "https://www.projectorcentral.com/mornight-resta-wellness-bed-ces.htm",
+    "publish_date": "2026-12-17",
+    "keywords": [
+      "Mornight",
+      "Resta",
+      "CES 2027",
+      "智慧床",
+      "沉浸式投影"
+    ],
+    "mentioned_brands": [
+      "Mornight"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3260,
+    "source_name": "ProjectorCentral",
+    "title_zh": "2026年度最佳投影機、銀幕與配件評選揭曉",
+    "summary_zh": "ProjectorCentral公佈了2026年度最佳評選結果，基於實際動手評測，匯集並推薦了本年度在家庭劇院、生活風格、可攜式以及商用領域表現最為出色的頂尖投影設備與相關配件。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/best-reviewed-projectors-2026.htm",
+    "publish_date": "2026-12-17",
+    "keywords": [
+      "ProjectorCentral",
+      "年度評選",
+      "家庭劇院投影機",
+      "可攜式投影機",
+      "投影銀幕"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3204,
     "source_name": "ProjectorScreen",
     "title_zh": "海信 Hisense XR10 投影機評測：憑藉優秀鏡頭與 HDR 表現脫穎而出",
@@ -451,6 +962,28 @@
       "Hisense",
       "Epson",
       "Spectra"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3263,
+    "source_name": "ProjectorCentral",
+    "title_zh": "Epson 開始出貨 PowerLite L320FG 與 L370EG 超輕巧雷射投影機",
+    "summary_zh": "Epson 宣布正式出貨全新的 PowerLite L320FG 與 L370EG 雷射投影機，專為教室、會議室及沉浸式應用環境設計，主打高亮度、鮮明影像表現以及便利的無線內容分享功能，提供多元空間更靈活的投影解決方案。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/epson-ships-powerlite-l320fg-l370eg.htm",
+    "publish_date": "2026-12-15",
+    "keywords": [
+      "Epson",
+      "PowerLite L320FG",
+      "PowerLite L370EG",
+      "雷射投影機",
+      "無線分享"
+    ],
+    "mentioned_brands": [
+      "Epson"
     ],
     "link_status": null
   },
@@ -841,6 +1374,50 @@
       "丫伯",
       "Yaber",
       "JBL"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3266,
+    "source_name": "ProjectorCentral",
+    "title_zh": "madVR Envy 3.0 更新支援 Dolby Vision 與擴充影像處理功能",
+    "summary_zh": "madVR 針對旗下的 Envy 影像處理器推出 3.0 版本更新，正式加入 Dolby Vision 杜比視界支援，並為全球數千個家庭劇院中的高階投影機、電視及電視牆帶來全新的影像處理功能，進一步提升高畫質顯示設備的視聽表現。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Indirect",
+    "url": "https://www.projectorcentral.com/madvr-envy-dolby-vision.htm",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "madVR Envy",
+      "Dolby Vision",
+      "影像處理器",
+      "家庭劇院",
+      "韌體更新"
+    ],
+    "mentioned_brands": [
+      "madVR"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3265,
+    "source_name": "ProjectorCentral",
+    "title_zh": "2026年假期送禮指南：ProjectorCentral推薦的最佳投影機、銀幕與配件",
+    "summary_zh": "ProjectorCentral發布2026年假期送禮指南，由專業團隊精選出本年度最受推薦的頂級投影機、投影銀幕及影音周邊配件，為消費者在年末選購家庭劇院設備提供專業參考清單。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/holiday-projector-gift-guide-2026.htm",
+    "publish_date": "2026-12-11",
+    "keywords": [
+      "送禮指南",
+      "投影機推薦",
+      "投影銀幕",
+      "AV配件",
+      "ProjectorCentral"
+    ],
+    "mentioned_brands": [
+      "ProjectorCentral"
     ],
     "link_status": null
   },
@@ -3295,6 +3872,26 @@
     "link_status": null
   },
   {
+    "id": 3261,
+    "source_name": "ProjectorCentral",
+    "title_zh": "2026年黑色星期五15大最佳投影機優惠：4K與便攜型",
+    "summary_zh": "ProjectorCentral針對2026年黑色星期五與網路星期一推出15款最佳投影機優惠整理，提供全年最低價格，涵蓋4K高畫質與便攜式投影機，協助消費者升級家庭劇院。",
+    "category": "市場數據",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/black-friday-projectors-2026.htm",
+    "publish_date": "2026-11-20",
+    "keywords": [
+      "Black Friday",
+      "Cyber Monday",
+      "4K投影機",
+      "便攜投影機",
+      "特惠活動"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3022,
     "source_name": "ZOL投影機頻道",
     "title_zh": "Aurzen推出ZIP Pro三折疊口袋投影機：具備1080P與200流明規格",
@@ -4951,6 +5548,27 @@
     "link_status": null
   },
   {
+    "id": 3268,
+    "source_name": "ProjectorCentral",
+    "title_zh": "歐巴馬總統中心內部揭秘：客製化投影技術與影音設計",
+    "summary_zh": "本文深入探討歐巴馬總統中心博物館內部的創意投影技術與客製化銀幕設計，並透過該館影音團隊的獨家訪談，揭露展場中應用的特殊投影設備與影音系統整合細節，展現投影技術在現代大型展覽與紀念場館中的實際應用成果。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/obama-presidential-center-projection-tech.htm",
+    "publish_date": "2026-11-13",
+    "keywords": [
+      "投影技術",
+      "客製化銀幕",
+      "影音設計",
+      "展覽應用"
+    ],
+    "mentioned_brands": [
+      "Obama Presidential Center"
+    ],
+    "link_status": null
+  },
+  {
     "id": 2909,
     "source_name": "Reddit r/projectors",
     "title_zh": "捷克消費者尋求約1.5千歐元預算之短焦雷射投影機建議",
@@ -5269,6 +5887,29 @@
     ],
     "mentioned_brands": [
       "XGIMI"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3259,
+    "source_name": "ProjectorCentral",
+    "title_zh": "明基解析高爾夫模擬器投影機兼作家庭劇院的7大必備功能",
+    "summary_zh": "明基（BenQ）針對高爾夫模擬器投影機同時作為家庭劇院使用的應用場景，歸納出七項選購時的核心功能要點，涵蓋4K高解析度、HDR支援，以及針對遊戲體驗設計的低輸入延遲等關鍵規格，為消費者在建構多功能投影娛樂空間時提供專業的評估標準與選機指南。",
+    "category": "技術動態",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/benq-golf-simulator-to-home-theater.htm",
+    "publish_date": "2026-11-12",
+    "keywords": [
+      "BenQ",
+      "高爾夫模擬器",
+      "家庭劇院",
+      "4K",
+      "HDR",
+      "低輸入延遲"
+    ],
+    "mentioned_brands": [
+      "BenQ"
     ],
     "link_status": null
   },
@@ -12819,6 +13460,27 @@
     "link_status": null
   },
   {
+    "id": 3258,
+    "source_name": "ProjectorCentral",
+    "title_zh": "AWOL LuxVision 投影機開放預購至 11 月 2 日",
+    "summary_zh": "AWOL Vision 宣佈旗下 AWOL LuxVision 投影機正式展開預購活動，消費者僅需支付 100 美元訂金，即可解鎖專屬的超級早鳥優惠福利。官方預計該款新機將於 11 月 3 日正式上市，本次預購為期至 11 月 2 日截止。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/awol-luxvision-pre-order.htm",
+    "publish_date": "2026-10-23",
+    "keywords": [
+      "AWOL Vision",
+      "AWOL LuxVision",
+      "預購",
+      "早鳥優惠"
+    ],
+    "mentioned_brands": [
+      "AWOL Vision"
+    ],
+    "link_status": null
+  },
+  {
     "id": 2394,
     "source_name": "ZOL投影機頻道",
     "title_zh": "松下 PT-BMZ62C 6500流明激光工程投影機促銷價 15599 元",
@@ -14274,6 +14936,28 @@
     "link_status": null
   },
   {
+    "id": 3264,
+    "source_name": "ProjectorCentral",
+    "title_zh": "萬聖節投影機創意玩法與五款熱門機型推薦",
+    "summary_zh": "ProjectorCentral網站介紹了如何利用投影機來提升萬聖節居家裝飾的恐怖氛圍，並舉辦萬聖節恐怖電影之夜。文章提供了多種萬聖節投影改造技巧，並推薦了五款適合用於萬聖節佈置與觀影的熱門投影機型，協助消費者打造獨特的節慶視覺體驗。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/halloween-projector-hacks.htm",
+    "publish_date": "2026-10-20",
+    "keywords": [
+      "萬聖節",
+      "投影機應用",
+      "居家裝飾",
+      "電影之夜",
+      "推薦機型"
+    ],
+    "mentioned_brands": [
+      "ProjectorCentral"
+    ],
+    "link_status": null
+  },
+  {
     "id": 2303,
     "source_name": "Reddit r/projectors",
     "title_zh": "極米 XGIMI Elfin Flip Plus 投影機實際體驗評價：畫質令人失望",
@@ -15297,6 +15981,28 @@
     ],
     "mentioned_brands": [
       "Murango"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3269,
+    "source_name": "ProjectorCentral",
+    "title_zh": "夏普全新體驗中心提供DLP與LCD投影機並排對比展示",
+    "summary_zh": "夏普（Sharp）近期舉辦位於美國伊利諾州道納斯格羅夫（Downers Grove）的行政體驗中心盛大重開活動。該中心現場展示了先進的dvLED電視牆解決方案，並特別規劃LCD與DLP投影機的並排實際對比展示，讓參訪者能直觀比較不同投影技術的顯示效果與差異。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/sharp-experience-center-opens-illinois.htm",
+    "publish_date": "2026-10-16",
+    "keywords": [
+      "夏普",
+      "體驗中心",
+      "DLP",
+      "LCD",
+      "dvLED"
+    ],
+    "mentioned_brands": [
+      "Sharp"
     ],
     "link_status": null
   },
@@ -17894,6 +18600,28 @@
     "link_status": null
   },
   {
+    "id": 3270,
+    "source_name": "ProjectorCentral",
+    "title_zh": "極米推出HORIZON 30系列投影機，主打4K 120Hz流暢娛樂體驗",
+    "summary_zh": "極米（XGIMI）正式發表全新HORIZON 30系列投影機，主打高亮度的4K解析度與120Hz高更新率效能，並具備深邃的對比度表現。該系列產品兼具靈活性，非常適合用於觀賞電影、進行遊戲以及欣賞各類體育賽事，為家庭娛樂帶來更為流暢與清晰的視覺體驗。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/xgimi-horizon-30-projector-launch.htm",
+    "publish_date": "2026-10-12",
+    "keywords": [
+      "XGIMI",
+      "HORIZON 30",
+      "4K 120Hz",
+      "投影機",
+      "新品發布"
+    ],
+    "mentioned_brands": [
+      "XGIMI"
+    ],
+    "link_status": null
+  },
+  {
     "id": 2050,
     "source_name": "Reddit r/projectors",
     "title_zh": "全新極米 Horizon 20 出現鏡頭異音、角落褐斑與梯形校正故障疑慮",
@@ -19097,6 +19825,25 @@
     "link_status": null
   },
   {
+    "id": 3262,
+    "source_name": "ProjectorCentral",
+    "title_zh": "打造高爾夫模擬器：投影機、空間與關鍵組件設計指南",
+    "summary_zh": "本文探討如何規劃家用或商用高爾夫模擬器配置，詳細介紹打擊網幕、投影機與追蹤系統等核心組件，並分析空間配置與關鍵規格需求，協助使用者打造完善的模擬高爾夫環境。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/designing-a-golf-simulator.htm",
+    "publish_date": "2026-10-08",
+    "keywords": [
+      "高爾夫模擬器",
+      "投影機",
+      "空間配置",
+      "打擊網幕"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 1981,
     "source_name": "XGIMI官方",
     "title_zh": "極米科技將於10月12日發表HORIZON 30系列4K三色雷射投影機",
@@ -19773,6 +20520,54 @@
     "mentioned_brands": [
       "Nebula",
       "Epson"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3257,
+    "source_name": "ProjectorCentral",
+    "title_zh": "AWOL 秋季亞馬遜會員日投影機促銷：10月6日至7日",
+    "summary_zh": "AWOL 針對 10 月 6 日至 7 日的秋季亞馬遜會員日（Fall Prime Day）推出投影機特惠活動，涵蓋 Aetherion 與 Valerion 系列的 4K 雷射投影機，同時提供多款家庭劇院組合優惠，吸引消費者選購。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/awol-fall-prime-day-projector-deals.htm",
+    "publish_date": "2026-10-06",
+    "keywords": [
+      "AWOL",
+      "Prime Day",
+      "4K雷射投影機",
+      "家庭劇院",
+      "促銷折扣"
+    ],
+    "mentioned_brands": [
+      "AWOL",
+      "Aetherion",
+      "Valerion"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3256,
+    "source_name": "ProjectorCentral",
+    "title_zh": "14款最佳亞馬遜Prime Day投影機特惠活動助您升級家庭劇院",
+    "summary_zh": "ProjectorCentral追蹤並精選了14款最值得關注的亞馬遜Prime Day投影機特惠折扣。此次促銷涵蓋多種類型的高階機種，包含主打高畫質的4K家庭劇院投影機、專為遊戲玩家設計的低延遲遊戲投影機、輕巧便攜的行動投影機，以及適合短距離安裝的超短焦（UST）投影機，提供消費者多樣化的升級選擇。",
+    "category": "市場數據",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorcentral.com/14-top-prime-day-projector-deals.htm",
+    "publish_date": "2026-10-06",
+    "keywords": [
+      "Prime Day",
+      "特惠",
+      "4K家庭劇院",
+      "遊戲投影機",
+      "便攜投影機",
+      "超短焦投影機"
+    ],
+    "mentioned_brands": [
+      "Amazon",
+      "ProjectorCentral"
     ],
     "link_status": null
   },
