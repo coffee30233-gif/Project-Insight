@@ -1,5 +1,93 @@
 [
   {
+    "id": 3276,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "奧圖碼 JEV9120 家用投影機特價促銷 15999 元",
+    "summary_zh": "通路消息指出，奧圖碼（Optoma）旗下主打家用、超高清與 3D 遊戲功能的 JEV9120 投影機，近日於經銷商「易仁科技」展開特價促銷活動，優惠售價為新台幣或人民幣 15999 元。該機型具備高畫質與遊戲支援能力，鎖定家用娛樂市場，提供消費者入手的好時機。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12907200.html",
+    "publish_date": "2026-12-30",
+    "keywords": [
+      "奧圖碼",
+      "JEV9120",
+      "家用投影機",
+      "特價促銷",
+      "3D遊戲投影"
+    ],
+    "mentioned_brands": [
+      "奧圖碼",
+      "Optoma"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3275,
+    "source_name": "ZOL投影機頻道",
+    "title_zh": "奧圖碼 REV9178 投影機促銷優惠 19999 元",
+    "summary_zh": "奧圖碼 REV9178 投影機目前於經銷商「易仁科技」展開特價促銷活動，優惠售價為 19999 元人民幣。商家位於北京市海淀區知春路 111 號理想大廈，提供消費者前往現場諮詢與選購，鎖定尋求沉浸式觀影體驗的市場。",
+    "category": "新品發布",
+    "importance": 2,
+    "relevance": "Direct",
+    "url": "https://projector.zol.com.cn/1290/12907198.html",
+    "publish_date": "2026-12-30",
+    "keywords": [
+      "奧圖碼",
+      "REV9178",
+      "投影機",
+      "促銷",
+      "價格"
+    ],
+    "mentioned_brands": [
+      "奧圖碼",
+      "Optoma"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3273,
+    "source_name": "DigiTimes",
+    "title_zh": "2026年回顧：AI熱潮將綠電轉化為台灣下一個瓶頸",
+    "summary_zh": "本文探討台灣在2026年面臨的能源挑戰，隨著AI熱潮爆發，用電需求急劇增加，使得綠色電力供應成為台灣產業發展的下一個瓶頸。台電與相關電力供應面臨嚴峻考驗，這可能對台灣的高科技製造與產業鏈帶來潛在影響。",
+    "category": "供應鏈",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261228VL221/taiwan-2026-electricity-taiwan-power-company-demand.html",
+    "publish_date": "2026-12-30",
+    "keywords": [
+      "AI",
+      "綠電",
+      "台灣電力",
+      "能源瓶頸"
+    ],
+    "mentioned_brands": [
+      "台灣電力公司"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3274,
+    "source_name": "AV Network",
+    "title_zh": "HARMAN Professional 如何為社區連結健康、娛樂與公共空間",
+    "summary_zh": "本文探討 HARMAN Professional 如何透過整合影音解決方案，為社區打造兼具健康、娛樂與社交功能的公共空間。HARMAN 強調其技術架構能有效串聯各類場域，提升用戶體驗與空間利用效率。雖然文中未詳述具體投影機型號，但作為專業影音整合商，其系統設計常涵蓋投影顯示與控制設備，對於大型公共空間的影音部署具有參考價值。",
+    "category": "技術動態",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.avnetwork.com/news/how-harman-professional-connects-wellness-entertainment-and-community-spaces-for-a-community",
+    "publish_date": "2026-12-29",
+    "keywords": [
+      "HARMAN Professional",
+      "影音整合",
+      "公共空間",
+      "系統解決方案"
+    ],
+    "mentioned_brands": [
+      "HARMAN Professional"
+    ],
+    "link_status": null
+  },
+  {
     "id": 3271,
     "source_name": "ProjectorReviews",
     "title_zh": "Spectra Shadowscape 抗光幕評測",
