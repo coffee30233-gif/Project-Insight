@@ -2,7 +2,11 @@
   "years": [
     {
       "year": 2026,
-      "annual": null,
+      "annual": {
+        "file": "2026-annual.md",
+        "hasSlides": true,
+        "hasPdf": false
+      },
       "months": [
         {
           "year": 2026,
