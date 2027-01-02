@@ -1,5 +1,101 @@
 [
   {
+    "id": 3299,
+    "source_name": "IT之家",
+    "title_zh": "日立、索尼等企業聯手推進日本晶片設計人才培訓計畫",
+    "summary_zh": "日立與索尼等11家日本企業將加入東京科學大學牽頭的半導體創新與共創平台（SiCA）計畫，攜手解決日本半導體產業在晶片設計領域的短板。自今年4月起，該平台將針對大學生及企業員工開設線上課程與實作實訓，力爭在未來10年內培養超過6600名晶片設計人才，以緩解日本高達9000人的設計人才缺口。",
+    "category": "供應鏈",
+    "importance": 3,
+    "relevance": "Maybe",
+    "url": "https://www.ithome.com/1/050/939.htm",
+    "publish_date": "2027-01-02",
+    "keywords": [
+      "日本半導體",
+      "晶片設計",
+      "人才培訓",
+      "日立",
+      "索尼"
+    ],
+    "mentioned_brands": [
+      "日立",
+      "索尼",
+      "愛德万測試",
+      "三井住友銀行",
+      "高塔半導體",
+      "台積電",
+      "Rapidus"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3302,
+    "source_name": "ProjectorScreen",
+    "title_zh": "極米將於CES 2027發表TITAN Noir Apex系列投影機，規格傳聞曝光",
+    "summary_zh": "極米（XGIMI）官方確認將於2027年1月5日在拉斯維加斯Fontainebleau舉辦CES發表會，正式推出全新TITAN Noir Apex系列投影機。根據網路論壇流出的傳聞規格，該系列包含Apex Pro、Apex Max與Apex Ultra Max三款型號，亮度介於6,000至8,000 ISO流明，搭載RGB三雷射光源、德州儀器DLPC 8555控制器，支援真實4K 120Hz與杜比視界2 Max。同時，極米也預告將同場發表客廳專用投影機系列及全新品牌雷射雕刻機。",
+    "category": "新品發布",
+    "importance": 4,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/xgimi-titan-noir-apex-home-theater-projector-announcement",
+    "publish_date": "2027-01-01",
+    "keywords": [
+      "XGIMI",
+      "TITAN Noir Apex",
+      "CES 2027",
+      "雷射投影機",
+      "4K 120Hz"
+    ],
+    "mentioned_brands": [
+      "XGIMI",
+      "Texas Instruments",
+      "MakeZen"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3301,
+    "source_name": "ProjectorScreen",
+    "title_zh": "極米XGIMI AURA Luxe超短焦雷射電視規格傳聞：預計搭載鏡頭位移與4K 120Hz",
+    "summary_zh": "根據網路傳聞指出，極米XGIMI即將在CES 2027發表全新AURA Luxe系列超短焦雷射電視，包含Ultra Max、Max與Pro等型號。最大亮點為傳出將搭載實體水平與垂直鏡頭位移功能，旗艦款具備最高10,000:1原生對比度、4K 120Hz更新率、Dolby Vision 2 Max及80W Harman Kardon音響。官方預計於1月正式公布詳細規格與售價。",
+    "category": "新品發布",
+    "importance": 3,
+    "relevance": "Direct",
+    "url": "https://www.projectorscreen.com/blogs/insights/xgimi-aura-luxe-ultra-short-throw-ust-projector-announcement",
+    "publish_date": "2027-01-01",
+    "keywords": [
+      "XGIMI",
+      "AURA Luxe",
+      "超短焦投影機",
+      "雷射電視",
+      "鏡頭位移",
+      "CES 2027",
+      "4K 120Hz"
+    ],
+    "mentioned_brands": [
+      "XGIMI",
+      "Harman Kardon"
+    ],
+    "link_status": null
+  },
+  {
+    "id": 3297,
+    "source_name": "DigiTimes",
+    "title_zh": "超越GPU，AI算力競賽在連線技術開啟全新戰場",
+    "summary_zh": "本文探討人工智慧發展下，除GPU算力競爭外，基礎設施連線技術與處理器營收的擴展新戰場，探討2026年AI基礎設施的擴張趨勢。",
+    "category": "技術動態",
+    "importance": 2,
+    "relevance": "Maybe",
+    "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html",
+    "publish_date": "2027-01-01",
+    "keywords": [
+      "AI",
+      "GPU",
+      "基礎設施",
+      "連線技術"
+    ],
+    "mentioned_brands": [],
+    "link_status": null
+  },
+  {
     "id": 3296,
     "source_name": "ZOL投影機頻道",
     "title_zh": "易仁科技投影強勢入圍京華雲采 YR-JFH48UBST激光投影儀熱銷",

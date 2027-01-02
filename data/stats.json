@@ -1,20 +1,20 @@
 {
-  "total_articles": 2282,
+  "total_articles": 2286,
   "total_sources": 35,
   "by_source": {
     "Reddit r/projectors": 920,
     "ZOL投影機頻道": 759,
     "ProjectorReviews": 122,
     "ProjectorCentral": 86,
-    "ProjectorScreen": 83,
+    "ProjectorScreen": 85,
     "投影時代": 71,
-    "DigiTimes": 55,
+    "DigiTimes": 56,
     "當貝Dangbei官方": 49,
     "XGIMI官方": 33,
     "ZNDS投影頻道": 25,
     "AV Network": 20,
     "Epson官方": 19,
-    "IT之家": 12,
+    "IT之家": 13,
     "知乎": 2,
     "流媒体网": 2,
     "新浪科技": 2,
@@ -39,18 +39,19 @@
     "AVS Forum": 1
   },
   "by_category": {
-    "供應鏈": 56,
+    "供應鏈": 57,
     "市場數據": 215,
-    "技術動態": 266,
-    "新品發布": 1745
+    "技術動態": 267,
+    "新品發布": 1747
   },
-  "latest_publish_date": "2026-12-31",
+  "latest_publish_date": "2027-01-02",
   "link_check": {
     "by_status": {
       "blocked": 1521,
       "dead": 18,
       "error": 2,
-      "ok": 1638
+      "ok": 1638,
+      "unchecked": 6
     },
     "last_checked_at": "2027-01-01T09:04:49.624206+00:00"
   }
